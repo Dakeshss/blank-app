@@ -1,0 +1,1 @@
+"""Gallery market-research bot."""
