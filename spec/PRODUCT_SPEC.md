@@ -1,6 +1,6 @@
 # Product spec v0.1: swipe-to-folder photo organiser for iPhone
 
-Working name: **TBD** (see Open decisions). Status: draft for review. Evidence behind every requirement is in
+Working name: **TBD** (see Open decisions). Status: draft for review. Decisions so far: Resurface is in v1; testing on a personal iPhone with a free Apple ID until TestFlight. Evidence behind every requirement is in
 `research/reports/FINDINGS.md`. Technical claims marked ⚠️ are **unverified** and must be proven in a prototype
 spike (section 9) before they are relied on. I cannot compile or run iOS code from the cloud environment this was
 written in; all of section 9 needs a Mac with Xcode and a physical iPhone.
@@ -64,10 +64,18 @@ Success target: 500 photos sorted into a 2-level hierarchy in under 10 minutes.
 - Browse: Years › Months › Folders. Folder tree view with counts.
 - Honest pricing screen (section 7).
 - Handles iCloud-only originals (show thumbnail, fetch on demand with progress).
+- **Resurface (memories-style), decided as a launch requirement.** Scoped to what a third-party app can really build:
+  an "On this day" row, a per-folder "Highlights" reel (best shots in `Vietnam`, auto-playing slideshow with music), a
+  home-screen widget, and an optional daily notification. Built on-device from capture dates, places, and
+  quality/similarity scoring (Vision). Apple's own Memories engine and search are not available to us, so this will
+  be simpler than Apple's at launch; the differentiator is that it understands **your folders** (Apple's Memories
+  has no concept of `Vietnam › Postable`). ⚠️ I believe newer Vision releases include an image-aesthetics scoring
+  request, and that the Photos framework exposes only limited Memory/moment collections; both must be confirmed
+  in spike 7 before we commit to the exact feature set.
 
 **v1.1**
 - Duplicate / near-duplicate / blurry finder feeding the same swipe UI (Vision feature prints).
-- **Resurface**: on-this-day and per-folder highlights, widget + notification. ⚠️ Apple's own Memories and ML search are not exposed to third parties as far as I found; this must be our own on-device logic (dates, places, Vision). Treat "Apple-quality memories" as a stretch goal, not a v1 promise.
+- Resurface upgrades: richer themes (people, pets, trips), shareable highlight videos. ("Apple-quality memories" remains a stretch goal; Apple's engine is not available to third parties.)
 - Metadata sync via CloudKit; Share Sheet export of any folder (AirDrop, Messages, Files) at full quality.
 
 **Later / needs research**
@@ -97,9 +105,10 @@ Success target: 500 photos sorted into a 2-level hierarchy in under 10 minutes.
 3. **Scale:** 50k-asset library; measure memory and card latency.
 4. **Limited access:** confirm exactly what works and what throws; design the explainer.
 5. **Shared albums:** can a third-party app read, write, or create iCloud Shared Albums? Decides the sharing roadmap.
+7. **Resurface feasibility:** does Vision's aesthetics scoring exist on our minimum iOS and run fast enough on-device for 50k photos (score lazily, cache in SwiftData)? What does PhotoKit expose of Apple's own memories/moments, if anything?
 6. **Unsorted query:** efficient "in no user album" computation (likely by iterating user collections once and subtracting) on a large library.
 
-Exit criterion: all of 1–3 pass; otherwise the architecture changes (e.g. own library mirror) and this spec is revised.
+Exit criterion: all of 1–3 pass (and 7 passes or is descoped); otherwise the architecture changes (e.g. own library mirror) and this spec is revised.
 
 ## 10. Metrics
 
@@ -116,7 +125,7 @@ Crowded: swipe-to-clean (Swipewipe, Clever Cleaner, Cleaner Kit, Picnic). Small:
 3. **Name** and App Store category (Photo & Video vs Productivity).
 4. **Pricing:** subscription vs one-time vs both.
 5. **Do you have a Mac with Xcode and an Apple Developer account ($99/yr)?** Without a Mac I can write the Swift code but nobody can compile or test it, and TestFlight needs the account.
-6. **Scope of v1:** is Resurface (memories-style) a launch requirement, or acceptable in v1.1?
+6. ~~Scope of v1: is Resurface a launch requirement?~~ **Decided: yes, in v1** (scoped as above). Cost: v1 is larger; the MVP timeline should be sized with spike 7's result.
 
 ## Sources
 
