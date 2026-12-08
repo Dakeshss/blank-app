@@ -1,0 +1,60 @@
+01. [editing / praise / google_photos] Immich is amazing, but it's a Google Photos alternative, not a RAW editor alternative.
+02. [sharing / request / google_photos] When I need to share photos with friends, I'll upload them to a photo hosting service like Google Photos or Flickr.
+03. [sharing / complaint / google_photos] (automatic add and share between multiple people) but I can't see the option anymore on Android.
+04. [sync_storage_cloud / praise / apple_photos] Ask HN: Best alternatives to iCloud Photos in 2024?
+05. [performance_bugs / complaint / apple_photos] The only problem I've run into is with long videos sometimes being laggy.
+06. [privacy_security / complaint / apple_photos] the one I've noticed being the worst for lock ups is the camera / photos app, which is frankly very surprising given how central the photography usecase appears to be to iPhone sales and therefore Apple's bottom line.
+07. [camera_roll_clutter / request / apple_photos] so my wife will need to step up her game and start taking 10,000 photos a month before I run afoul of this.
+08. [sync_storage_cloud / praise / general] If you're in the Apple ecosystem, please set up a recovery key so that your loved ones can access your photos and other things in case something unexpected should happen:
+09. [no_folders / praise / general] Folders have some nifty properties, like good deletion handling, permissions management and intuitive movement from and to different drives, but they don't outweigh the advantage of specialized entities for most people.
+10. [export_portability / praise / google_photos] mmich gives you that clean, very easy UX/UI, targeting every regular user as a real alternative to Google or Apple offerings, yet you can't easily and safely import your photos.
+11. [sync_storage_cloud / complaint / apple_photos] This effectively forces users to sync their entire camera roll to iCloud just to keep using Shared Albums as before.
+12. [media_formats_quality / complaint / general] Son you can't even upload HEIC photos to apple support, which is an iphone native file format all of your photos are in by default.
+13. [sharing / request / general] iCloud photo albums can be shared to an email address - the recipient does not need to have an account with Apple.
+14. [ai_features / complaint / general] Machine Learning is making this better, but ideally albums or folders wouldn't be such a pain in the ass to actually use in day-to-day life.
+15. [redesign_ui / complaint / apple_photos] Also, the journalism use case suffers from the same fundamental issue all of these use cases suffer from: People will "verify" the picture by looking at the repost of a screenshot of the verification UI, not by verifying the original themselves.
+16. [ai_features / complaint / apple_photos] And by making Apple AI (which is something I do not use for many reasons, but mainly because of Climate Change) their focus, I am afraid they are losing and making their operating Systems worse.
+17. [sync_storage_cloud / complaint / apple_photos] If you don’t upgrade to a smaller phone you don’t have this problem: you can make an exact clone of the existing phone to the new phone with the migration tool with or without iCloud.
+18. [sync_storage_cloud / praise / google_photos] It's a great backup alternative and I commend the team behind it, but it is far from being a product I'd recommend as an everyday photo gallery app.
+19. [media_formats_quality / praise / general] Jake Archibald has an excellent post about progressive image rendering, including some metrics on JPEG XL compared to AVIF[0].
+20. [media_formats_quality / praise / google_photos] Get personalized insights based on your YouTube data, like video and music recommendations.
+21. [search / request / apple_photos] Ideally, I would like my photos to be tagged, sorted and the ability to search individuals.
+22. [no_folders / request / general] Instead you need a shared photo album for photos, a shared notes folder for notes, a shared "apple invites invite" for a calendar event, etc etc.
+23. [privacy_security / praise / google_photos] This is a (long) story of how over the years I've tried several alternatives (the good old Picasa, Monument 2, Synology Photos) to end building an Unraid server and test there a lot of self-hosted alternatives, which I compare to finally select Immich, the one that I think is the best for me.
+24. [media_formats_quality / complaint / general] Apples support website doesn't support apples file formats
+25. [sorting_dates_metadata / complaint / apple_photos] Reading the comments here, it sounds like metadata preservation is a big pain point for many people — I'd be curious whether that's the first thing folks would want added, or if simple bulk export already covers most needs.
+26. [search / praise / general] photos/album search now includes video understanding, which imo seems very good from the first 2 examples they showed.
+27. [media_formats_quality / praise / general] In my opinion, the Mac peaked in the mid-to-late 2000s, where Mac OS X provided users a solid operating system that was easy to use, and where Macs came bundled with a variety of apps from Apple that made it easy to do a lot of tasks many computer users care about, such as organizing music and photo
+28. [sharing / praise / general] After putting it off for years, I finally decided to start sharing my photo collection with friends and family.
+29. [pricing_ads_paywall / complaint / apple_photos] They will typically change their name to scam text just like the one here and share an album in iCloud Photos to the victim.
+30. [sync_storage_cloud / complaint / apple_photos] They will typically change their name to scam text just like the one here and share an album in iCloud Photos to the victim.
+31. [search / complaint / apple_photos] You cannot even search.
+32. [sharing / praise / general] They're now 7, 13, and 15, and the fact that they have accounts makes it SOOOOOOOOO much easier to share them content they may care about in the future, like family vacation itineraries, congratulatory or welcome emails about specific events or achievements, copies of school transcripts, and perhaps
+33. [sync_storage_cloud / request / apple_photos] I understand the need to support full-resolution photos, but that should be opt-in—not a requirement to upload my entire photo library to Apple.
+34. [export_portability / complaint / google_photos] (automatic add and share between multiple people) but I can't see the option anymore on Android.
+35. [media_formats_quality / complaint / apple_photos] The only problem I've run into is with long videos sometimes being laggy.
+36. [camera_roll_clutter / request / general] There is no need to see 50 photos of each vacation or birthday, but it's nice to see 3-5 and have the ability to dig deeper if you want to.
+37. [media_formats_quality / praise / apple_photos] iOS has no problem with most current raw formats, and you can even convert them to JPEGs right in the phone.
+38. [redesign_ui / complaint / apple_photos] One thing which bugs me since the last redesign of the horrible apple photos app, is that they changed its order of showing picture?!
+39. [redesign_ui / complaint / general] Generic tools like Word or Canva usually result in massive file sizes, broken formatting, and layout shifts when exporting.
+40. [camera_roll_clutter / complaint / general] Why are there actually nine background shades in that screenshot??
+41. [swipe_triage / praise / google_photos] I've come to the conclusion that the best way to avoid lock in with vendors like this is to use a photo organizer on your computer, and use that organizer to upload your media to $BIG_CLOUD so that you have a copy of all your media on your network.
+42. [sharing / complaint / general] Except that doesn't actually work because the majority of iOS apps are incapable of using a shared iCloud folder correctly (including apple's notes app, most of apple's apps) because apple tries to hide the filesystem so much, that even saving a file into a folder is basically impossible for most ap
+43. [export_portability / complaint / general] Of course, Mac OS X solved the Mac’s long-standing stability issues, and Mac OS X also came of age when the Windows world was suffering with malware and security issues.
+44. [sync_storage_cloud / praise / general] For dead relatives, I clean up the scans, fill out relevant metadata (date, description) and upload them to findagrave.com, ancestry.com, etc.
+45. [sync_storage_cloud / praise / google_photos] It works well enough, including auto syncing from iOS and Android.
+46. [sorting_dates_metadata / complaint / apple_photos] One thing which bugs me since the last redesign of the horrible apple photos app, is that they changed its order of showing picture?!
+47. [sync_storage_cloud / request / apple_photos] I should have used an iCloud photos backup tool like this much sooner.
+48. [sync_storage_cloud / praise / google_photos] Between the two major clouds, what do you use and what would you recommend: iCloud photos or Google Photos?
+49. [sorting_dates_metadata / complaint / general] Metadata not so fun).
+50. [sync_storage_cloud / complaint / general] The MUCH bigger deal (especially if you use Family Sharing) is that you cannot have shared your iCloud storage more than 1 other account.
+51. [sharing / complaint / apple_photos] This effectively forces users to sync their entire camera roll to iCloud just to keep using Shared Albums as before.
+52. [sharing / praise / google_photos] However when it came time to share those pictures, I informed everyone it would be best to get google photos where we could all dump the hundreds of pictures into one communal album.
+53. [privacy_security / praise / general] The painted line on the road or track is placed there as a visual reference for riders and spectators, and obviously organizers try to align the painted line with the photo finish camera as best as possible.
+54. [sync_storage_cloud / request / google_photos] I've yet to even broach the aspect of importing each giant bundle into immich because I've not had success in even grabbing the takeout files correctly, but would LOVE pointers on the best way of importing the roughly 700gb into the database without it ALL going wrong.
+55. [redesign_ui / praise / general] Folders have some nifty properties, like good deletion handling, permissions management and intuitive movement from and to different drives, but they don't outweigh the advantage of specialized entities for most people.
+56. [sharing / complaint / general] If everyone _doesn't_ use iOS devices, there are dozens of solutions that work well, from a shared google drive folder, to syncthing, but if even one person uses an iOS device, then suddenly none of the shared folders work, because apple has made it so creating a shared folder on iOS is bad for iClo
+57. [sync_storage_cloud / praise / general] actually it would be great if multiple people could email/use an app to share photos ie 2 people could upload photos to 3 frames.
+58. [sync_storage_cloud / complaint / apple_photos] I cannot for example, browse photos backed up in Timemachine in the Photos app just like with iCloud.
+59. [media_formats_quality / praise / general] You can get the best quality images from these devices with no loss of resolution or color.
+60. [sync_storage_cloud / praise / apple_photos] Or if I take a nice nature shot have it sync to a Samsung frame tv.
