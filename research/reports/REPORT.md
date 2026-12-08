@@ -1,6 +1,6 @@
 # iPhone photo-gallery market research (auto-generated)
 
-Generated 2026-12-08 · 1,037 public posts/reviews/comments · 1,183 tagged opinion sentences · data window 2024-06-10 → 2026-12-08
+Generated 2026-12-08 · 5,424 public posts/reviews/comments · 6,015 tagged opinion sentences · data window 2014-04-17 → 2026-12-08
 
 **How to read this:** every number is a count of real sentences from public sources, tagged by a keyword model (see `scout/themes.py`). *Weighted score* = mentions weighted by upvotes/likes/helpful votes. Treat it as a strong signal on *what* people care about, not a precise poll. Every quote links to its source.
 
@@ -8,8 +8,11 @@ Generated 2026-12-08 · 1,037 public posts/reviews/comments · 1,183 tagged opin
 
 | Source / type | Docs |
 |---|---:|
+| appstore/review | 2,193 |
 | hn/comment | 595 |
 | hn/post | 284 |
+| reddit/comment | 963 |
+| reddit/post | 1,231 |
 | youtube/video | 158 |
 
 ## 1. What people hate about Apple Photos & gallery apps (fix these)
@@ -18,102 +21,102 @@ Sentences about Apple Photos / the iPhone camera roll (and generic gallery talk)
 
 | # | Theme | Posts/reviews | Weighted score | Sources |
 |---|---|---:|---:|---|
-| 1 | **iCloud / sync / backup / storage cost** | 47 | 82.9 | HN 59 |
-| 2 | **Interface / redesign / ease of use** | 37 | 57.4 | HN 39 |
-| 3 | **Getting photos out / import / switching** | 37 | 51.2 | HN 45 |
-| 4 | **Camera roll is a cluttered dumping ground** | 31 | 48.7 | HN 34 |
-| 5 | **Slow, laggy, buggy, crashes, battery** | 30 | 44.5 | HN 35 |
-| 6 | **Live Photos, video, formats, quality loss** | 21 | 35.7 | HN 25 |
-| 7 | **Privacy, hidden / locked photos, data use** | 19 | 34.5 | HN 21 |
-| 8 | **AI: smart albums, recognition, clean-up, suggestions** | 17 | 29.2 | HN 22 |
-| 9 | **Sharing albums & photos with other people** | 15 | 22.9 | HN 19 |
-| 10 | **Search and finding a specific photo** | 13 | 21.1 | HN 13 |
-| 11 | **Subscriptions, paywalls, ads, surprise charges** | 13 | 20.7 | HN 16 |
-| 12 | **No folders / nested albums / hierarchy** | 6 | 17.3 | HN 7 |
+| 1 | **iCloud / sync / backup / storage cost** | 63 | 143.3 | Reddit 51, HN 19 |
+| 2 | **Memories, featured photos, resurfacing the past** | 57 | 141.4 | Reddit 56, HN 1 |
+| 3 | **Camera roll is a cluttered dumping ground** | 50 | 132.0 | Reddit 48, HN 5 |
+| 4 | **Slow, laggy, buggy, crashes, battery** | 46 | 123.7 | Reddit 44, HN 6 |
+| 5 | **Interface / redesign / ease of use** | 51 | 122.7 | Reddit 48, HN 11 |
+| 6 | **Putting photos into albums is slow and clunky** | 46 | 121.5 | Reddit 48, HN 1 |
+| 7 | **Live Photos, video, formats, quality loss** | 45 | 112.9 | Reddit 40, HN 6 |
+| 8 | **Sharing albums & photos with other people** | 40 | 101.0 | Reddit 36, HN 5 |
+| 9 | **No folders / nested albums / hierarchy** | 30 | 76.1 | Reddit 32, HN 1 |
+| 10 | **Search and finding a specific photo** | 22 | 72.7 | Reddit 23, HN 2 |
+| 11 | **Subscriptions, paywalls, ads, surprise charges** | 16 | 66.5 | Reddit 20, HN 4 |
+| 12 | **Accidental deletion, missing or lost photos** | 22 | 65.6 | Reddit 21, HN 2 |
 
 ### iCloud / sync / backup / storage cost
 *Product question: Will it sync reliably and not hold my photos hostage?*
 
-> “So I built an app called BackiGo that addresses this exact pain point - it allows direct backup of Live Photos from iPhone to external hard drives, no Mac needed.” — [HN, Hacker News, 2025-06-23](https://news.ycombinator.com/item?id=44352476)
-> “I Regret the Blood Pact I Have Made with iCloud Photos” — [HN, Hacker News, 2026-03-30](https://news.ycombinator.com/item?id=47576687)
-> “They "uploaded" in 15 minutes— which is impossible at my bandwidth.” — [HN, Hacker News, 2026-01-24](https://news.ycombinator.com/item?id=46746877)
+> “Hell yeah if someone does that, it sounds cool, BUT I KNOW the original cover of Rubber Soul doesn't have a bouncing album title and the visages of the beatles creeping toward me like a british hydra (again they might've imagined it, acid is wild).” — [Reddit, r/TIdaL, 2026-03-28](https://reddit.com/r/TIdaL/comments/1s5ulq6/let_me_turn_off_gif_album_covers_and_let_me_flag/)
+> “I Regret the Blood Pact I Have Made with iCloud Photos” — [HN, 2026-03-30](https://news.ycombinator.com/item?id=47576687)
+> “Messages gets better syncing, offloaded media handling, faster camera capture inserts, automatic retry for failed messages, continuous sending of photos/videos/texts, consolidated Tapback notifications, conversation search by phone number or contact nickname,…” — [Reddit, r/HomeKit, 2026-06-08](https://reddit.com/r/HomeKit/comments/1u0juff/wwdc26_claimed_bug_fixes_and_platform_improvements/oqisop6/)
 
-### Interface / redesign / ease of use
-*Product question: Is it obvious without a tutorial?*
+### Memories, featured photos, resurfacing the past
+*Product question: Does the app bring the good stuff back without being asked?*
 
-> “I kept running into two annoyances: getting config files in and out of a simulator is clunky (digging into CoreSimulator UUID folders or running simctl), and on the iPhone Duo simulator I couldn't even drag and drop images onto the window at all.” — [HN, Hacker News, 2026-11-26](https://news.ycombinator.com/item?id=50657070)
-> “I felt like a lot of fitness apps out there were too complicated to get started with, messy UI, too many settings etc.” — [HN, Hacker News, 2026-07-11](https://news.ycombinator.com/item?id=48871138)
-> “I built SendFast ( ) because I was tired of clunky urls, and not knowing when my files are viewed.” — [HN, Hacker News, 2025-03-01](https://news.ycombinator.com/item?id=43218360)
-
-### Getting photos out / import / switching
-*Product question: Can I leave any time with my albums intact?*
-
-> “Photos cannot export AVIF, ImageIO cannot write it, and no other third party app on the store does it either.” — [HN, Hacker News, 2026-05-22](https://news.ycombinator.com/item?id=48235309)
-> “Hi HN, I built Rollport, a cross-platform app (Windows, Mac and Linux) to import photos/videos from my iPhone to my computer, because the Windows Photos app always crashed and I do not want to use iCloud Photos or similar services.” — [HN, Hacker News, 2026-10-13](https://news.ycombinator.com/item?id=50070837)
-> “The most painful/annoying part during this transition was getting my data to sync between Linux and my iPhone, and to then be able to *view* that data.” — [HN, Hacker News, 2026-05-16](https://news.ycombinator.com/item?id=48159960)
+> “Spacial widgets to decorate spaces - You can do things not possible in the real world like putting a clock on the wall or hanging a picture!” — [Reddit, r/apple, 2025-06-09](https://reddit.com/r/apple/comments/1l7ewbh/wwdc_2025_postevent_megathread/mww4zlh/)
+> “But in delivering her thoughts and childhood memories, Meghan once again revealed a lack of any substance.” — [Reddit, r/DlistedRoyals, 2026-03-15](https://reddit.com/r/DlistedRoyals/comments/1ruodcr/i_too_get_to_make_mistakes_how_meghan_put_herself/)
+> “Why did people not post permanently anymore, why had memories been condensed into 10 second clips that disappeared?” — [Reddit, r/digitalminimalism, 2026-07-25](https://reddit.com/r/digitalminimalism/comments/1v6auv4/i_like_real_boredom/)
 
 ### Camera roll is a cluttered dumping ground
 *Product question: Does the camera roll stay organised by itself?*
 
-> “This lets you find not just your best photos, but also large, unwanted photos and videos filling up your iCloud storage, and the hundreds of useless screenshots and forgettable photos cluttering up your Photos library.” — [HN, Hacker News, 2025-06-10](https://news.ycombinator.com/item?id=44236094)
-> “I felt like a lot of fitness apps out there were too complicated to get started with, messy UI, too many settings etc.” — [HN, Hacker News, 2026-07-11](https://news.ycombinator.com/item?id=48871138)
-> “The cool thing about the app is that it has no backend - everything lives client side (didn't want to handle medical data at all on a backend - would have been a real mess to do so as a solo dev on a small side project!).” — [HN, Hacker News, 2026-09-21](https://news.ycombinator.com/item?id=49784830)
+> “I won't provide as many screenshots of these setups directly (I'm limited to 20 photos on Reddit) but they may be on the Imgur link.” — [Reddit, r/allthemods, 2026-03-07](https://reddit.com/r/allthemods/comments/1rn62od/atm10_100000000_atm_stars_achieved/)
+> “The photos app has disappeared up its own ass with useless AI suggestions cluttering-out actually useful functionality.” — [Reddit, r/ios, 2025-08-21](https://reddit.com/r/ios/comments/1mwdb0o/am_i_going_insane_or_is_the_iphone_getting/)
+> “I would be so annoyed if i couldn't ever remove something from downloads, and that's what my camera roll feels like.” — [Reddit, r/iphone, 2025-05-17](https://reddit.com/r/iphone/comments/1koy1fs/lol_lmao_even/msuuy25/)
 
 ### Slow, laggy, buggy, crashes, battery
 *Product question: Is it instant on a 50,000-photo library?*
 
-> “Many are slow and bloated, lack accurate nutrition data, or don’t respect user privacy.” — [HN, Hacker News, 2024-11-25](https://news.ycombinator.com/item?id=42233345)
-> “any feedback is super appreciated, especially on what's missing or on bugs you find :D” — [HN, Hacker News, 2026-09-21](https://news.ycombinator.com/item?id=49784830)
-> “powered from AC/USB (ie it doesn't have to run from a battery)” — [HN, Hacker News, 2025-09-23](https://news.ycombinator.com/item?id=45341781)
+> “When I first saw the backgrid photos of the rehearsal dinner gift, the monogram stuck out to me.” — [Reddit, r/GaylorSwift, 2026-07-04](https://reddit.com/r/GaylorSwift/comments/1un256b/meaning_behind_the_monogram/)
+> “Sell broken electronics and appliances for parts rather than throwing them away.** That laptop with a cracked screen still has a working keyboard, RAM, battery, and charging port that someone repairing the same model needs.” — [Reddit, r/SideHustleGold, 2026-06-29](https://reddit.com/r/SideHustleGold/comments/1uir6sa/60_uncommon_side_hustles_people_dont_usually/)
+> “These include Pdogg (84 credits), Bang PD (46 credits), Slow Rabbit (35 credits) and Supreme Boi (29 credits) (*again referring to album tracks here which can be considered full songs; since it's my own criteria, some might not find it fully accurate but it p…” — [Reddit, r/kpopthoughts, 2026-03-05](https://reddit.com/r/kpopthoughts/comments/1rlvnqi/bts_music_has_always_been_theirs_first_and/)
+
+### Interface / redesign / ease of use
+*Product question: Is it obvious without a tutorial?*
+
+> “Without proper tab bar, navigation in Photos or Music is more cumbersome and muscle memory went out of the window because the new interface constantly changes.” — [Reddit, r/ios, 2026-01-05](https://reddit.com/r/ios/comments/1q4j953/apple_software_doesnt_feel_like_apple_software/nxutby5/)
+> “Am I the only one who still finds the iOS 26 Photos app cluttered?” — [Reddit, r/ios26beta, 2025-09-28](https://reddit.com/r/ios26beta/comments/1nso0wz/am_i_the_only_one_who_still_finds_the_ios_26/)
+> “You may hate the AI slop, but a dead friend’s old photos are still there.” — [Reddit, r/CoherencePhysics, 2026-07-01](https://reddit.com/r/CoherencePhysics/comments/1ukyywu/facebook_is_not_dead_it_is_rotting_in_public/)
+
+### Putting photos into albums is slow and clunky
+*Product question: How many taps from camera roll to the right album?*
+
+> “Execute **bulk download operations** to acquire an artist's entire missing discography with a single click, or perform **album-level operations** to download specific missing albums or individual tracks.” — [Reddit, r/selfhosted, 2025-08-14](https://reddit.com/r/selfhosted/comments/1mq33x2/soulsync_automated_music_discovery_and_collection/)
+> “What is worth mentioning to cap off this review is that while the pain both of them went through making their albums can’t be compared, how they responded to their respective pains can.” — [Reddit, r/hiphopheads, 2026-01-06](https://reddit.com/r/hiphopheads/comments/1q53a41/album_of_the_year_5_little_simz_lotus/)
+> “Like other people, my albums on my PC are in folders, and if I create an album on Proton to add the contents of the folder, deleting them one by one on the photos page is very tedious.” — [Reddit, r/ProtonDrive, 2025-05-19](https://reddit.com/r/ProtonDrive/comments/1kq935r/feedback_for_drive_album/)
 
 ### Live Photos, video, formats, quality loss
 *Product question: Does it keep every pixel, Live Photo and video intact?*
 
-> “So I built an app called BackiGo that addresses this exact pain point - it allows direct backup of Live Photos from iPhone to external hard drives, no Mac needed.” — [HN, Hacker News, 2025-06-23](https://news.ycombinator.com/item?id=44352476)
-> “Agreed, but the price isn't as good and it seems a little less quality than an iPhone.” — [HN, Hacker News, 2024-08-17](https://news.ycombinator.com/item?id=41277885)
-> “This lets you find not just your best photos, but also large, unwanted photos and videos filling up your iCloud storage, and the hundreds of useless screenshots and forgettable photos cluttering up your Photos library.” — [HN, Hacker News, 2025-06-10](https://news.ycombinator.com/item?id=44236094)
-
-### Privacy, hidden / locked photos, data use
-*Product question: Can I lock a folder and trust where the data goes?*
-
-> “However, I’ve always been frustrated by the existing nutrition tracking apps.” — [HN, Hacker News, 2024-11-25](https://news.ycombinator.com/item?id=42233345)
-> “As I kept using it myself, I added things I thought were missing elsewhere, like a rocket launches and space mission tracker where you can see upcoming launches, revisit past missions, and read about their goals, vehicles, agencies, and timelines.” — [HN, Hacker News, 2026-01-14](https://news.ycombinator.com/item?id=46615178)
-> “It doesn't send any data and it doesn't have telemetry.” — [HN, Hacker News, 2026-10-16](https://news.ycombinator.com/item?id=50117598)
-
-### AI: smart albums, recognition, clean-up, suggestions
-*Product question: What can AI do for me that I don't have to ask for?*
-
-> “iCloud Photo Sharing Sucks – Can AI Help Me Replace It?” — [HN, Hacker News, 2026-03-18](https://news.ycombinator.com/item?id=47431873)
-> “AI tools enabled a solo 100-day build, which felt impossible before.” — [HN, Hacker News, 2025-12-17](https://news.ycombinator.com/item?id=46297969)
-> “Its 2025 and with AI you don't have to do all these anymore.” — [HN, Hacker News, 2025-09-01](https://news.ycombinator.com/item?id=45089247)
+> “Custom built Royal Enfield Chopper by Pa'adin Musa of Abah & Sons from Kepala Batas, Pulau Pinang will be featured on upcoming DicE Magazine issue № 113 with photos and videos taken by world-renowned filmmaker Mark Kirkland.” — [Reddit, r/malaysia, 2026-08-08](https://reddit.com/r/malaysia/comments/1vj3f9s/custom_built_royal_enfield_chopper_by_paadin_musa/)
+> “Perform **album-level operations** to download entire missing albums or individual tracks, view releases in **chronological timeline format** with Plex ownership overlay, and execute **bulk operations** to download all missing content for an artist with a sin…” — [Reddit, r/selfhosted, 2025-08-14](https://reddit.com/r/selfhosted/comments/1mq33x2/soulsync_automated_music_discovery_and_collection/)
+> “Why did people not post permanently anymore, why had memories been condensed into 10 second clips that disappeared?” — [Reddit, r/digitalminimalism, 2026-07-25](https://reddit.com/r/digitalminimalism/comments/1v6auv4/i_like_real_boredom/)
 
 ### Sharing albums & photos with other people
 *Product question: Can I share a folder with one link, at full quality, with anyone?*
 
-> “iCloud Photo Sharing Sucks – Can AI Help Me Replace It?” — [HN, Hacker News, 2026-03-18](https://news.ycombinator.com/item?id=47431873)
-> “That made documentation messy and raised privacy issues when sharing or backing up.” — [HN, Hacker News, 2025-10-29](https://news.ycombinator.com/item?id=45747549)
-> “It turns pictures from your library into jigsaw puzzles and Memory Match, plus a gallery a two-year-old can't edit, delete, or share from.” — [HN, Hacker News, 2026-10-07](https://news.ycombinator.com/item?id=49995864)
-
-### Search and finding a specific photo
-*Product question: Can I find 'Vietnam sunset' in under three seconds?*
-
-> “I don't have to build a search into every app, I can just ask the agent.” — [HN, Hacker News, 2026-04-24](https://news.ycombinator.com/item?id=47894947)
-> “I started working on this because I was frustrated with Apple Photos search (especially when I did not remember when or where I made the photo) and it often took a lot of time to find a specific old photo.” — [HN, Hacker News, 2026-01-09](https://news.ycombinator.com/item?id=46552351)
-> “Many of us take screenshots to save important info, but over time, our photo albums become chaotic, and it’s almost impossible to find the right information when we need it.” — [HN, Hacker News, 2025-04-28](https://news.ycombinator.com/item?id=43818777)
-
-### Subscriptions, paywalls, ads, surprise charges
-*Product question: Is the price fair and the paywall honest?*
-
-> “Google Drive links are long and annoying, WeTransfer has ads and expirations, and most alternatives don’t tell you if someone actually opened your file.” — [HN, Hacker News, 2025-03-01](https://news.ycombinator.com/item?id=43218360)
-> “You take move-in photos, cross your fingers at move-out, and hope the landlord doesn’t decide the scuff on the wall is “$400 worth of damage.” I’ve been there..and it sucks.” — [HN, Hacker News, 2025-11-02](https://news.ycombinator.com/item?id=45787850)
-> “She had thousands of photos and was tired of expensive cloud subscriptions.” — [HN, Hacker News, 2025-04-28](https://news.ycombinator.com/item?id=43821053)
+> “Without the tedious work of scouring archival documents, auction catalogues and grainy pictures and sharing all of it online for fellow fans, this egg would have probably eventually been scrapped for parts or melted down.” — [Reddit, r/HobbyDrama, 2024-12-30](https://reddit.com/r/HobbyDrama/comments/1hpvai9/fabergé_eggs_hunt_for_the_most_expensive_gift/)
+> “His name isn't on any of our shared classes roll calls, and his photo has disappeared from all of our yearbooks.” — [Reddit, r/nosleep, 2026-05-21](https://reddit.com/r/nosleep/comments/1tjo2ev/my_best_friend_isnt_real/)
+> “A couple of years prior, some friends and I wrote an album that explored our shared compulsion to put physical distance between ourselves and our problems.” — [Reddit, r/IndieFolk, 2026-05-16](https://reddit.com/r/IndieFolk/comments/1tf61m1/an_album_i_waited_6_years_to_release/)
 
 ### No folders / nested albums / hierarchy
 *Product question: Can I put an album inside an album (Trip > Postable)?*
 
-> “The manual approach of creating folders and selecting photos one by one is tedious, and keeping up with new photos becomes overwhelming” — [HN, Hacker News, 2025-06-23](https://news.ycombinator.com/item?id=44352476)
-> “I kept running into two annoyances: getting config files in and out of a simulator is clunky (digging into CoreSimulator UUID folders or running simctl), and on the iPhone Duo simulator I couldn't even drag and drop images onto the window at all.” — [HN, Hacker News, 2026-11-26](https://news.ycombinator.com/item?id=50657070)
-> “You don't have to worry about creating a title, organizing them into folders so you can try to find them when you need it.” — [HN, Hacker News, 2025-09-01](https://news.ycombinator.com/item?id=45089247)
+> “So if I moved a photo from the camera roll, it would be cut and pasted into the the separate folders and disappear from the camera roll.” — [Reddit, r/rant, 2025-03-25](https://reddit.com/r/rant/comments/1jjjwhs/holy_hell_the_android_fanboys_were_right_apple/mjnvtbp/)
+> “Like other people, my albums on my PC are in folders, and if I create an album on Proton to add the contents of the folder, deleting them one by one on the photos page is very tedious.” — [Reddit, r/ProtonDrive, 2025-05-19](https://reddit.com/r/ProtonDrive/comments/1kq935r/feedback_for_drive_album/)
+> “Advanced multi-library search.** Build nested AND/OR queries (file size, duration, dimensions--criteria Photos lacks), search one or many libraries, and save queries.” — [Reddit, r/macapps, 2025-11-05](https://reddit.com/r/macapps/comments/1op02vl/powerphotos_supercharges_and_complements_what/)
+
+### Search and finding a specific photo
+*Product question: Can I find 'Vietnam sunset' in under three seconds?*
+
+> “The search tool is already very powerful and the bottom stuff feels like filler and can waste time if you’re really trying to look for something.” — [Reddit, r/iphone, 2024-09-22](https://reddit.com/r/iphone/comments/1fmkrwv/for_the_new_photos_app_do_this_layout_youll_thank/)
+> “Search for any artist and instantly view their **complete discography** with real-time **ownership status indicators** showing which albums you own, which are missing, and completion percentages for partial collections.” — [Reddit, r/selfhosted, 2025-08-14](https://reddit.com/r/selfhosted/comments/1mq33x2/soulsync_automated_music_discovery_and_collection/)
+> “Drawing app in Messages, continuous photo/video sending, failed message retry, group conversation Shortcuts support, search by number or nickname, offloaded media thumbnails, consolidated Tapback notifications.” — [Reddit, r/iOSBeta, 2026-06-08](https://reddit.com/r/iOSBeta/comments/1u0gnsm/ios_27_beta_1_discussion/oqi8df5/)
+
+### Subscriptions, paywalls, ads, surprise charges
+*Product question: Is the price fair and the paywall honest?*
+
+> “Sell broken electronics and appliances for parts rather than throwing them away.** That laptop with a cracked screen still has a working keyboard, RAM, battery, and charging port that someone repairing the same model needs.” — [Reddit, r/SideHustleGold, 2026-06-29](https://reddit.com/r/SideHustleGold/comments/1uir6sa/60_uncommon_side_hustles_people_dont_usually/)
+> “\- \*\*Emery – Rub Some Dirt On It\*\* | LP, Album, Limited Edition, Black with Blood Red Splatter | Grade: NM/VG+ | Notes: SEALED - x/750 | Price: $35” — [Reddit, r/VinylCollectors, 2026-04-05](https://reddit.com/r/VinylCollectors/comments/1sda9f2/for_sale_moving_sale_posthardcore_metalcore_indie/)
+> “We need some sense that the place where someone posts a memorial picture is not also the place where the algorithm is testing whether a half naked scam account can keep us scrolling.” — [Reddit, r/CoherencePhysics, 2026-07-01](https://reddit.com/r/CoherencePhysics/comments/1ukyywu/facebook_is_not_dead_it_is_rotting_in_public/)
+
+### Accidental deletion, missing or lost photos
+*Product question: Can I always undo, and nothing ever vanishes?*
+
+> “His name isn't on any of our shared classes roll calls, and his photo has disappeared from all of our yearbooks.” — [Reddit, r/nosleep, 2026-05-21](https://reddit.com/r/nosleep/comments/1tjo2ev/my_best_friend_isnt_real/)
+> “The photos app has disappeared up its own ass with useless AI suggestions cluttering-out actually useful functionality.” — [Reddit, r/ios, 2025-08-21](https://reddit.com/r/ios/comments/1mwdb0o/am_i_going_insane_or_is_the_iphone_getting/)
+> “Execute **bulk download operations** to acquire an artist's entire missing discography with a single click, or perform **album-level operations** to download specific missing albums or individual tracks.” — [Reddit, r/selfhosted, 2025-08-14](https://reddit.com/r/selfhosted/comments/1mq33x2/soulsync_automated_music_discovery_and_collection/)
 
 ## 2. What people love (keep / copy these)
 
@@ -121,70 +124,70 @@ Same sources, praise only.
 
 | # | Theme | Posts/reviews | Weighted score | Sources |
 |---|---|---:|---:|---|
-| 1 | **AI: smart albums, recognition, clean-up, suggestions** | 39 | 79.8 | HN 43 |
-| 2 | **Interface / redesign / ease of use** | 35 | 74.5 | HN 41 |
-| 3 | **iCloud / sync / backup / storage cost** | 37 | 60.2 | HN 43 |
-| 4 | **Privacy, hidden / locked photos, data use** | 28 | 47.1 | HN 30 |
-| 5 | **Live Photos, video, formats, quality loss** | 24 | 36.3 | HN 27 |
-| 6 | **Memories, featured photos, resurfacing the past** | 19 | 34.6 | HN 19 |
-| 7 | **Getting photos out / import / switching** | 21 | 31.9 | HN 23 |
-| 8 | **Sharing albums & photos with other people** | 14 | 30.0 | HN 16 |
-
-### AI: smart albums, recognition, clean-up, suggestions
-*Product question: What can AI do for me that I don't have to ask for?*
-
-> “For those who have been doing software development & "tech" lately using AI tools, and feel they have a great setup & flow - I would love to hear what your dev setup is, what tools you're using and what workflow has been working best for you (and your team).” — [HN, Hacker News, 2026-06-05](https://news.ycombinator.com/item?id=48413629)
-> “Ask BeanBook AI → From brew temps to bean facts, get instant answers” — [HN, Hacker News, 2025-06-30](https://news.ycombinator.com/item?id=44426476)
-> “Are there any good desktop apps that solve this problem with AI?” — [HN, Hacker News, 2024-06-24](https://news.ycombinator.com/item?id=40776477)
-
-### Interface / redesign / ease of use
-*Product question: Is it obvious without a tutorial?*
-
-> “I'd love to hear your feedback on the layout, scanning performance, or anything else.” — [HN, Hacker News, 2026-07-02](https://news.ycombinator.com/item?id=48762000)
-> “Log grind size, roast timeline, ratings & notes → All saved in a clean, elegant UI” — [HN, Hacker News, 2025-06-30](https://news.ycombinator.com/item?id=44426476)
-> “And unlike say a calorie tracker WhatsApp bot, I also have a nice visual interface to look at my meals.” — [HN, Hacker News, 2026-04-24](https://news.ycombinator.com/item?id=47894947)
-
-### iCloud / sync / backup / storage cost
-*Product question: Will it sync reliably and not hold my photos hostage?*
-
-> “Super easy to backup new photos” — [HN, Hacker News, 2025-06-23](https://news.ycombinator.com/item?id=44352476)
-> “Luckily I found out that GPT-4o (free tier) is good enough to take a few photos I uploaded of a bag and parse it’s roaster, varietal, origin, tasting notes, roast date, etc.” — [HN, Hacker News, 2024-08-26](https://news.ycombinator.com/item?id=41359100)
-> “So brightness/saturation/hue adjustments use the okLCH color space, and there's an option to do a "content-aware resize" with seam carving, which is fast because it's parallelized using Sam Westrick's triangle-blocking algorithm [0].” — [HN, Hacker News, 2026-05-31](https://news.ycombinator.com/item?id=48350064)
-
-### Privacy, hidden / locked photos, data use
-*Product question: Can I lock a folder and trust where the data goes?*
-
-> “Seal is an iOS app for iPhone and iPad that lets you write an Envelope (an encrypted bundle of passwords, photos, voice memos, etc...) for all of your loved ones when you're gone.” — [HN, Hacker News, 2026-09-19](https://news.ycombinator.com/item?id=49763311)
-> “Fast, lightweight and to the point - The app is just about tracking your nutrition and makes that front and center.” — [HN, Hacker News, 2024-11-25](https://news.ycombinator.com/item?id=42233345)
-> “And unlike say a calorie tracker WhatsApp bot, I also have a nice visual interface to look at my meals.” — [HN, Hacker News, 2026-04-24](https://news.ycombinator.com/item?id=47894947)
-
-### Live Photos, video, formats, quality loss
-*Product question: Does it keep every pixel, Live Photo and video intact?*
-
-> “The feedback from users has been fantastic, and the app reached #54 in the Mac App Store's Photos & Videos chart last week.” — [HN, Hacker News, 2025-06-10](https://news.ycombinator.com/item?id=44236094)
-> “As this is the first public version I'd love to have feedback on UI/UX as well as search quality and your overall opinion on this.” — [HN, Hacker News, 2026-01-09](https://news.ycombinator.com/item?id=46552351)
-> “Swiftdata is great until you touch migrations; I deferred Spanish localization specifically to keep raw data values stable.” — [HN, Hacker News, 2026-05-24](https://news.ycombinator.com/item?id=48256017)
-
-### Memories, featured photos, resurfacing the past
-*Product question: Does the app bring the good stuff back without being asked?*
-
-> “For those who have been doing software development & "tech" lately using AI tools, and feel they have a great setup & flow - I would love to hear what your dev setup is, what tools you're using and what workflow has been working best for you (and your team).” — [HN, Hacker News, 2026-06-05](https://news.ycombinator.com/item?id=48413629)
-> “I’d love to hear: does this solve a real problem for you?” — [HN, Hacker News, 2025-04-25](https://news.ycombinator.com/item?id=43792829)
-> “I'd love for you to try it and send me any feedback you have.” — [HN, Hacker News, 2026-10-28](https://news.ycombinator.com/item?id=50268115)
-
-### Getting photos out / import / switching
-*Product question: Can I leave any time with my albums intact?*
-
-> “So what's the best choice in 2024 for a user like me, iOS or Android?” — [HN, Hacker News, 2024-08-17](https://news.ycombinator.com/item?id=41277885)
-> “Swiftdata is great until you touch migrations; I deferred Spanish localization specifically to keep raw data values stable.” — [HN, Hacker News, 2026-05-24](https://news.ycombinator.com/item?id=48256017)
-> “Android app has been accepted within ~week with no issues raised.” — [HN, Hacker News, 2026-12-07](https://news.ycombinator.com/item?id=50796383)
+| 1 | **Sharing albums & photos with other people** | 63 | 249.3 | Reddit 68, HN 4 |
+| 2 | **Memories, featured photos, resurfacing the past** | 58 | 181.6 | Reddit 60, HN 1 |
+| 3 | **Live Photos, video, formats, quality loss** | 44 | 158.5 | Reddit 44, HN 3 |
+| 4 | **Interface / redesign / ease of use** | 28 | 89.8 | Reddit 26, HN 4 |
+| 5 | **Privacy, hidden / locked photos, data use** | 21 | 85.5 | Reddit 24, HN 2 |
+| 6 | **iCloud / sync / backup / storage cost** | 34 | 78.6 | Reddit 22, HN 13 |
+| 7 | **Putting photos into albums is slow and clunky** | 21 | 71.0 | Reddit 24, HN 1 |
+| 8 | **Search and finding a specific photo** | 16 | 65.6 | Reddit 16, HN 2 |
 
 ### Sharing albums & photos with other people
 *Product question: Can I share a folder with one link, at full quality, with anyone?*
 
-> “Thanks for sharing the knowledge!” — [HN, Hacker News, 2026-06-05](https://news.ycombinator.com/item?id=48413629)
-> “Makes team collaboration easy & smooth, just like Slack or Teams” — [HN, Hacker News, 2025-09-22](https://news.ycombinator.com/item?id=45328751)
-> “It takes about 3 to 5 years of constant discipline to mold yourself into a great remote collaborator.” — [HN, Hacker News, 2025-11-19](https://news.ycombinator.com/item?id=45985870)
+> “Many fans praised the rollout of this album as the best of the year between the various interviews, music videos, and collaborative product launches.” — [Reddit, r/hiphopheads, 2026-01-21](https://reddit.com/r/hiphopheads/comments/1qizbzb/album_of_the_year_21_clipse_let_god_sort_em_out/)
+> “We’ve shared so many wonderful days together; my photo album is overflowing with our happy pictures.” — [Reddit, r/RATS, 2026-07-10](https://reddit.com/r/RATS/comments/1uso4my/please_offer_some_unconventional_advice_regarding/)
+> “Picture this: you've just made a bunch of new friends at a concert, and before you part ways, you want to quickly share the photos you took together.” — [Reddit, r/Android, 2026-05-12](https://reddit.com/r/Android/comments/1tb8dxv/new_features_emojis_security_improvements_heres/)
+
+### Memories, featured photos, resurfacing the past
+*Product question: Does the app bring the good stuff back without being asked?*
+
+> “Thank you all for being such wonderful humans and for giving someone like me a place to feel so welcomed and accepted and allowing me to make some amazing memories in what are likely my final months.” — [Reddit, r/taskmaster, 2026-01-27](https://reddit.com/r/taskmaster/comments/1qo0y5t/my_taskmaster_live_experience/)
+> “Having been in the GF’s shoes to some extent, it really does feel like the ex wife is “peeing on things” to mark territory when they bring up old memories or make comments like “look what beautiful kids we made” or whatever.” — [Reddit, r/BestofRedditorUpdates, 2025-10-19](https://reddit.com/r/BestofRedditorUpdates/comments/1oavykl/new_update_how_do_i_41f_deal_with_unexpected/)
+> “So after a trip, I put together an “outfit of the day”-style album using those outfits, photographing my then one-year-old in each one as a way to say thank you and preserve those memories.” — [Reddit, r/vanderpumprules, 2026-08-13](https://reddit.com/r/vanderpumprules/comments/1vmx3v2/i_didnt_know_stassi_had_another_brother/p3d2cd4/)
+
+### Live Photos, video, formats, quality loss
+*Product question: Does it keep every pixel, Live Photo and video intact?*
+
+> “Many fans praised the rollout of this album as the best of the year between the various interviews, music videos, and collaborative product launches.” — [Reddit, r/hiphopheads, 2026-01-21](https://reddit.com/r/hiphopheads/comments/1qizbzb/album_of_the_year_21_clipse_let_god_sort_em_out/)
+> “So, what happens when system gets a photo or a video, it does model routing to Gemini model, Pro 3.1, cause it's the best at determining coordinates from photo or video, without tag, no need to have an location tag of course...” — [Reddit, r/ArtificialInteligence, 2026-03-06](https://reddit.com/r/ArtificialInteligence/comments/1rmdiu3/ai_agents_today_are_far_more_dangerous_that_you/)
+> “The good thing about pinned collections is that you can also select what you want at the front and center of searching, like videos, albums, etc.” — [Reddit, r/iphone, 2024-09-22](https://reddit.com/r/iphone/comments/1fmkrwv/for_the_new_photos_app_do_this_layout_youll_thank/)
+
+### Interface / redesign / ease of use
+*Product question: Is it obvious without a tutorial?*
+
+> “Your passwords, photos, messages, favorite apps, contacts, eSIM, and even your homescreen layout can migrate wirelessly from your iPhone to your new Android device.” — [Reddit, r/Android, 2026-05-12](https://reddit.com/r/Android/comments/1tb8dxv/new_features_emojis_security_improvements_heres/)
+> “When you choose a photo for your Lock screen, the photo will automatically be adjusted to best fit your clock and widget layout.” — [Reddit, r/samsunggalaxy, 2026-04-27](https://reddit.com/r/samsunggalaxy/comments/1sx1ye5/one_ui_85_changelog_for_galaxy_s23_series_is_a/)
+> “If anything, it serves as a memory of a now distant simpler time, where we shared memes making fun of our professors in facebook groups, and uploaded every candid photo from our parties in hundred image albums documenting our weekend fun.” — [Reddit, r/LawFirm, 2026-06-07](https://reddit.com/r/LawFirm/comments/1tz0fjj/unpopular_opinion_let_the_new_generation_of/)
+
+### Privacy, hidden / locked photos, data use
+*Product question: Can I lock a folder and trust where the data goes?*
+
+> “The original version of this track features arguably the best sample flip on the album, which is of a 1970s track by Saudi artist Talal Mudah, but the sample wasn’t originally cleared.” — [Reddit, r/hiphopheads, 2026-01-21](https://reddit.com/r/hiphopheads/comments/1qizbzb/album_of_the_year_21_clipse_let_god_sort_em_out/)
+> “The system creates clean directory structures like `Transfer/Artist/Artist - Album/01 - Track.flac` for albums and `Transfer/Artist/Artist - Single/Single.flac` for singles.” — [Reddit, r/selfhosted, 2025-08-14](https://reddit.com/r/selfhosted/comments/1mq33x2/soulsync_automated_music_discovery_and_collection/)
+> “The album and the track "Hot Summer" were nominated for the Best Rap & Hip-Hop Album and Best Rap & Hip-Hop Song at the 2015 Korean Music Awards.” — [Reddit, r/khiphop, 2025-10-29](https://reddit.com/r/khiphop/comments/1oj2g67/a_masterpiece_album_in_korean_hiphop/)
+
+### iCloud / sync / backup / storage cost
+*Product question: Will it sync reliably and not hold my photos hostage?*
+
+> “The original version of this track features arguably the best sample flip on the album, which is of a 1970s track by Saudi artist Talal Mudah, but the sample wasn’t originally cleared.” — [Reddit, r/hiphopheads, 2026-01-21](https://reddit.com/r/hiphopheads/comments/1qizbzb/album_of_the_year_21_clipse_let_god_sort_em_out/)
+> “If anything, it serves as a memory of a now distant simpler time, where we shared memes making fun of our professors in facebook groups, and uploaded every candid photo from our parties in hundred image albums documenting our weekend fun.” — [Reddit, r/LawFirm, 2026-06-07](https://reddit.com/r/LawFirm/comments/1tz0fjj/unpopular_opinion_let_the_new_generation_of/)
+> “It’s efficient enough to handle entire albums or boxes of loose photos and makes it easy to back up everything.” — [Reddit, r/declutter, 2025-09-13](https://reddit.com/r/declutter/comments/1nf6q9b/grandma_died_and_i_have_to_declutter_her_house_to/ndxz122/)
+
+### Putting photos into albums is slow and clunky
+*Product question: How many taps from camera roll to the right album?*
+
+> “From all these, the ones deemed the best make it into the album.” — [Reddit, r/kpopthoughts, 2026-03-05](https://reddit.com/r/kpopthoughts/comments/1rlvnqi/bts_music_has_always_been_theirs_first_and/)
+> “She told me how she spent endless hours into making it for me over the past year and decided to make it a celebratory album for our love.” — [Reddit, r/sugarlifestyleforum, 2024-10-11](https://reddit.com/r/sugarlifestyleforum/comments/1g1f5aa/sbf_i_dont_think_im_cut_out_for_this_lifestyle/)
+> “So as to start albums that I can touch in the physical world, I’ve moved over to this quite awesome D700.” — [Reddit, r/Cameras, 2026-07-04](https://reddit.com/r/Cameras/comments/1un8oaq/my_new_nikon_d700/)
+
+### Search and finding a specific photo
+*Product question: Can I find 'Vietnam sunset' in under three seconds?*
+
+> “So, what happens when system gets a photo or a video, it does model routing to Gemini model, Pro 3.1, cause it's the best at determining coordinates from photo or video, without tag, no need to have an location tag of course...” — [Reddit, r/ArtificialInteligence, 2026-03-06](https://reddit.com/r/ArtificialInteligence/comments/1rmdiu3/ai_agents_today_are_far_more_dangerous_that_you/)
+> “The good thing about pinned collections is that you can also select what you want at the front and center of searching, like videos, albums, etc.” — [Reddit, r/iphone, 2024-09-22](https://reddit.com/r/iphone/comments/1fmkrwv/for_the_new_photos_app_do_this_layout_youll_thank/)
+> “Every search result includes a stream button for instant preview, and the **matched download system** provides artist/album matching modals for accurate metadata assignment.” — [Reddit, r/selfhosted, 2025-08-14](https://reddit.com/r/selfhosted/comments/1mq33x2/soulsync_automated_music_discovery_and_collection/)
 
 ## 3. What people explicitly ask for (“I wish…”, “why can’t…”)
 
@@ -192,109 +195,109 @@ Phrased as wishes or ‘why can’t it…’ questions: the clearest feature-req
 
 | # | Theme | Posts/reviews | Weighted score | Sources |
 |---|---|---:|---:|---|
-| 1 | **iCloud / sync / backup / storage cost** | 19 | 32.0 | HN 22 |
-| 2 | **Interface / redesign / ease of use** | 12 | 31.5 | HN 12 |
-| 3 | **Memories, featured photos, resurfacing the past** | 10 | 21.5 | HN 10 |
-| 4 | **AI: smart albums, recognition, clean-up, suggestions** | 9 | 19.1 | HN 9 |
-| 5 | **Search and finding a specific photo** | 8 | 16.8 | HN 8 |
-| 6 | **Live Photos, video, formats, quality loss** | 9 | 15.2 | HN 9 |
-| 7 | **Getting photos out / import / switching** | 10 | 14.1 | HN 10 |
-| 8 | **Sharing albums & photos with other people** | 7 | 14.0 | HN 10 |
-| 9 | **Editing tools** | 5 | 10.4 | HN 6 |
-| 10 | **Subscriptions, paywalls, ads, surprise charges** | 6 | 10.3 | HN 6 |
+| 1 | **iCloud / sync / backup / storage cost** | 15 | 37.1 | Reddit 10, HN 6 |
+| 2 | **Interface / redesign / ease of use** | 13 | 34.7 | Reddit 12, HN 1 |
+| 3 | **Memories, featured photos, resurfacing the past** | 11 | 32.1 | Reddit 10, HN 1 |
+| 4 | **Live Photos, video, formats, quality loss** | 11 | 28.5 | Reddit 10, HN 2 |
+| 5 | **Sharing albums & photos with other people** | 10 | 27.3 | Reddit 9, HN 4 |
+| 6 | **Editing tools** | 11 | 20.0 | Reddit 9, HN 2 |
+| 7 | **Privacy, hidden / locked photos, data use** | 6 | 19.2 | Reddit 7 |
+| 8 | **Putting photos into albums is slow and clunky** | 6 | 14.7 | Reddit 6 |
+| 9 | **No folders / nested albums / hierarchy** | 6 | 13.4 | Reddit 6 |
+| 10 | **Search and finding a specific photo** | 4 | 11.0 | HN 2, Reddit 2 |
 
 ### iCloud / sync / backup / storage cost
 *Product question: Will it sync reliably and not hold my photos hostage?*
 
-> “Dragging moves files by default (same as iCloud Drive, because it uses File Provider on the startup volume)—hold Option to copy.” — [HN, Hacker News, 2026-11-26](https://news.ycombinator.com/item?id=50657070)
-> “Other than giving users ability to see their content it allows users to take a photo of accounting document that will be processed and uploaded into their account.” — [HN, Hacker News, 2026-12-07](https://news.ycombinator.com/item?id=50796383)
-> “So brightness/saturation/hue adjustments use the okLCH color space, and there's an option to do a "content-aware resize" with seam carving, which is fast because it's parallelized using Sam Westrick's triangle-blocking algorithm [0].” — [HN, Hacker News, 2026-05-31](https://news.ycombinator.com/item?id=48350064)
+> “Shared Album expiry, Android/Windows participation, access requests, richer collaboration link previews, additional participant permissions, faster iCloud access, option to prioritize iCloud Photos sync.” — [Reddit, r/iOSBeta, 2026-06-08](https://reddit.com/r/iOSBeta/comments/1u0gnsm/ios_27_beta_1_discussion/oqi8df5/)
+> “It would be nice to be able to add these pictures so they are already there and uploaded for later on, especially so they don't get lost.” — [Reddit, r/familysearch, 2026-07-21](https://reddit.com/r/familysearch/comments/1v2b6uu/memories_for_the_living_persons_on_my_tree/)
+> “\* Option to prioritize syncing to iCloud Photos” — [Reddit, r/iphone, 2026-06-08](https://reddit.com/r/iphone/comments/1u0jsee/wwdc26_claimed_bug_fixes_and_platform_improvements/oqiroyk/)
 
 ### Interface / redesign / ease of use
 *Product question: Is it obvious without a tutorial?*
 
-> “I'd love to hear your feedback on the layout, scanning performance, or anything else.” — [HN, Hacker News, 2026-07-02](https://news.ycombinator.com/item?id=48762000)
-> “Tell HN: In the UK, iOS 26.4 needs an age check to change content restrictions” — [HN, Hacker News, 2026-03-25](https://news.ycombinator.com/item?id=47511919)
-> “I would like to claim that I wrote NO CODE for this, but I had to write a simple get/put adapter the Lambda function, but most of that are copy paste from a tutorial anyways ;)” — [HN, Hacker News, 2024-08-26](https://news.ycombinator.com/item?id=41359100)
+> “\- Please add a "reduced UI motion" toggle for those with photo-sensitivity, the Compendium is especially needs this.” — [Reddit, r/InfinityNikki, 2025-07-14](https://reddit.com/r/InfinityNikki/comments/1m010xc/the_infinity_nikki_survey_suggestion_master_list/)
+> “It introduces **Gallery View** for browsing subreddit media, completely redesigned (and customisable!) **profile and subreddit headers**, a rebuilt and searchable **Settings**, the ability to vote and create Reddit **Polls**, modern **Chat and Moderator Mail*…” — [Reddit, r/ApolloReborn, 2026-07-30](https://reddit.com/r/ApolloReborn/comments/1vazmhf/apollo_reborn_350_gallery_view_redesigned/)
+> “There used to be an option to HIDE a photo from camera roll AND move it to album.” — [Reddit, r/ios, 2024-09-23](https://reddit.com/r/ios/comments/1fn9663/am_i_using_the_photos_app_wrong_do_people_really/lohnwi6/)
 
 ### Memories, featured photos, resurfacing the past
 *Product question: Does the app bring the good stuff back without being asked?*
 
-> “For those who have been doing software development & "tech" lately using AI tools, and feel they have a great setup & flow - I would love to hear what your dev setup is, what tools you're using and what workflow has been working best for you (and your team).” — [HN, Hacker News, 2026-06-05](https://news.ycombinator.com/item?id=48413629)
-> “I hope it's because another product manager decided this for you, and you have no recourse, and I hope that they are gone forever.” — [HN, Hacker News, 2026-09-16](https://news.ycombinator.com/item?id=49721254)
-> “I'd love for you to try it and send me any feedback you have.” — [HN, Hacker News, 2026-10-28](https://news.ycombinator.com/item?id=50268115)
-
-### AI: smart albums, recognition, clean-up, suggestions
-*Product question: What can AI do for me that I don't have to ask for?*
-
-> “For those who have been doing software development & "tech" lately using AI tools, and feel they have a great setup & flow - I would love to hear what your dev setup is, what tools you're using and what workflow has been working best for you (and your team).” — [HN, Hacker News, 2026-06-05](https://news.ycombinator.com/item?id=48413629)
-> “You may ask to you AI assistant: "Find my photos with George in NY at last summer by using videre" and that should be enough (of course you need to define who is George via `videre gallery` People section first).” — [HN, Hacker News, 2026-10-16](https://news.ycombinator.com/item?id=50117598)
-> “Keeping it free does mean I need to keep AI costs from going sky-high.” — [HN, Hacker News, 2026-05-24](https://news.ycombinator.com/item?id=48256017)
-
-### Search and finding a specific photo
-*Product question: Can I find 'Vietnam sunset' in under three seconds?*
-
-> “Ideally, I would like my photos to be tagged, sorted and the ability to search individuals.” — [HN, Hacker News, 2024-06-24](https://news.ycombinator.com/item?id=40776477)
-> “You may ask to you AI assistant: "Find my photos with George in NY at last summer by using videre" and that should be enough (of course you need to define who is George via `videre gallery` People section first).” — [HN, Hacker News, 2026-10-16](https://news.ycombinator.com/item?id=50117598)
-> “As this is the first public version I'd love to have feedback on UI/UX as well as search quality and your overall opinion on this.” — [HN, Hacker News, 2026-01-09](https://news.ycombinator.com/item?id=46552351)
+> “\* Option to include photos of yourself in Photo Shuffle” — [Reddit, r/iphone, 2026-06-08](https://reddit.com/r/iphone/comments/1u0jsee/wwdc26_claimed_bug_fixes_and_platform_improvements/oqiroyk/)
+> “Option to include photos of yourself in Photo Shuffle” — [Reddit, r/iphone, 2026-06-08](https://reddit.com/r/iphone/comments/1u0lo7h/heres_the_list_of_what_apple_claims_that_theyll/)
+> “\- \*\*Dying Wish – Fragments Of A Bitter Memory\*\* | LP, Album, Ltd, Cle | Grade: NM/NM | Price: $40” — [Reddit, r/VinylCollectors, 2026-04-05](https://reddit.com/r/VinylCollectors/comments/1sda9f2/for_sale_moving_sale_posthardcore_metalcore_indie/)
 
 ### Live Photos, video, formats, quality loss
 *Product question: Does it keep every pixel, Live Photo and video intact?*
 
-> “If i transfer a photo on my iphone via google drive or some other cloud service, it inevitably needs to be changed to jpg.” — [HN, Hacker News, 2025-12-19](https://news.ycombinator.com/item?id=46326261)
-> “Recipients don’t need an account & can preview files (images/videos/pdf) instantly without ads” — [HN, Hacker News, 2025-03-01](https://news.ycombinator.com/item?id=43218360)
-> “As this is the first public version I'd love to have feedback on UI/UX as well as search quality and your overall opinion on this.” — [HN, Hacker News, 2026-01-09](https://news.ycombinator.com/item?id=46552351)
-
-### Getting photos out / import / switching
-*Product question: Can I leave any time with my albums intact?*
-
-> “If i transfer a photo on my iphone via google drive or some other cloud service, it inevitably needs to be changed to jpg.” — [HN, Hacker News, 2025-12-19](https://news.ycombinator.com/item?id=46326261)
-> “Export everything into a clean, court-ready report if you need to dispute charges.” — [HN, Hacker News, 2025-11-02](https://news.ycombinator.com/item?id=45787850)
-> “You also need to explicitly enable this reference image mode in the camera app, and then it's also quite easy to accidentally loose the reference part when sharing or exporting the image, so the user experience is definitively still a bit rough around the edg…” — [HN, Hacker News, 2026-11-03](https://news.ycombinator.com/item?id=50358401)
+> “The camera app has the option to save photos and videos directly to a connected external storage device.” — [Reddit, r/samsung, 2026-03-27](https://reddit.com/r/samsung/comments/1s5c8st/an_overview_of_the_one_ui_85_stable_update/)
+> “There is one thing that is demanding is that Apple should let the users/iCloud subscribers decide if they want to share original photos or videos which count against their iCloud storage.” — [Reddit, r/ApplePhotos, 2025-09-28](https://reddit.com/r/ApplePhotos/comments/1nruyq3/well_this_is_no_fun/nglyyoj/)
+> “edit: the photos app needs better updates/different features, and better quality of life changes.” — [Reddit, r/ios, 2024-09-23](https://reddit.com/r/ios/comments/1fn9663/am_i_using_the_photos_app_wrong_do_people_really/lohr1pm/)
 
 ### Sharing albums & photos with other people
 *Product question: Can I share a folder with one link, at full quality, with anyone?*
 
-> “I want to set up and send a few photo frames (<5) to a few family members and have the ability to remotely upload/show pictures on them.” — [HN, Hacker News, 2025-09-23](https://news.ycombinator.com/item?id=45341781)
-> “I would like to share the IOS release of Journal, a personal organization app I have been working on.” — [HN, Hacker News, 2025-03-21](https://news.ycombinator.com/item?id=43431540)
-> “You also need to explicitly enable this reference image mode in the camera app, and then it's also quite easy to accidentally loose the reference part when sharing or exporting the image, so the user experience is definitively still a bit rough around the edg…” — [HN, Hacker News, 2026-11-03](https://news.ycombinator.com/item?id=50358401)
+> “Shared Album expiry, Android/Windows participation, access requests, richer collaboration link previews, additional participant permissions, faster iCloud access, option to prioritize iCloud Photos sync.” — [Reddit, r/iOSBeta, 2026-06-08](https://reddit.com/r/iOSBeta/comments/1u0gnsm/ios_27_beta_1_discussion/oqi8df5/)
+> “I wish I could look back on my marriage and appreciate the fond memories and be able to share those with my kids, but my ex made all of it feel like a complete lie.” — [Reddit, r/Divorce_Men, 2026-07-10](https://reddit.com/r/Divorce_Men/comments/1us73zm/do_you_still_keep_your_ex_pictures_together/owob8oq/)
+> “There is one thing that is demanding is that Apple should let the users/iCloud subscribers decide if they want to share original photos or videos which count against their iCloud storage.” — [Reddit, r/ApplePhotos, 2025-09-28](https://reddit.com/r/ApplePhotos/comments/1nruyq3/well_this_is_no_fun/nglyyoj/)
 
 ### Editing tools
 *Product question: Is editing good enough that people don't leave for another app?*
 
-> “So what I wanted to was make an image editor capable of doing the simple edits I often need to do, but with full HDR support, which is rare in browser editors.” — [HN, Hacker News, 2026-05-31](https://news.ycombinator.com/item?id=48350064)
-> “Since the system restructures messages to keep everything consistent and searchable, I lost the ability to edit them in a normal way.” — [HN, Hacker News, 2026-04-16](https://news.ycombinator.com/item?id=47789821)
-> “I would love to hear from anyone who uses generative AI -- what is your workflow between purely AI generators and more traditional editing?” — [HN, Hacker News, 2026-12-03](https://news.ycombinator.com/item?id=50747466)
+> “Eventually would like to replace my curated photos with albums that I can adjust in the file manager.” — [Reddit, r/webdev, 2026-07-27](https://reddit.com/r/webdev/comments/1v7p06s/portfolio_site_and_blog_media_management/)
+> “Most of the time the app wouldn't add the whole album or it would create duplicate songs so I always had to make tedious edits to my playlist that I never should have needed to make.” — [Reddit, r/AppleMusic, 2024-10-14](https://reddit.com/r/AppleMusic/comments/1g3cwyd/moving_on/lrx1f35/)
+> “edit: the photos app needs better updates/different features, and better quality of life changes.” — [Reddit, r/ios, 2024-09-23](https://reddit.com/r/ios/comments/1fn9663/am_i_using_the_photos_app_wrong_do_people_really/lohr1pm/)
 
-### Subscriptions, paywalls, ads, surprise charges
-*Product question: Is the price fair and the paywall honest?*
+### Privacy, hidden / locked photos, data use
+*Product question: Can I lock a folder and trust where the data goes?*
 
-> “Recipients don’t need an account & can preview files (images/videos/pdf) instantly without ads” — [HN, Hacker News, 2025-03-01](https://news.ycombinator.com/item?id=43218360)
-> “Export everything into a clean, court-ready report if you need to dispute charges.” — [HN, Hacker News, 2025-11-02](https://news.ycombinator.com/item?id=45787850)
-> “After that you need a subscription or pre-paid pages that never expire.” — [HN, Hacker News, 2026-11-24](https://news.ycombinator.com/item?id=50622161)
+> “There used to be an option to HIDE a photo from camera roll AND move it to album.” — [Reddit, r/ios, 2024-09-23](https://reddit.com/r/ios/comments/1fn9663/am_i_using_the_photos_app_wrong_do_people_really/lohnwi6/)
+> “For example, I have completed *23* albums (19 not counting Character Albums, which for album tracking reasons I did NOT count as albums in month 1), which is going to skew my personal data, since none of those variants have the ability to appear in my shop.” — [Reddit, r/MarvelSnap, 2026-04-20](https://reddit.com/r/MarvelSnap/comments/1sqrghy/ive_been_tracking_my_variant_shop_for_30_days/)
+> “However, since updating to One UI 8.5, the option to view, open, or access these "Private Albums" has completely disappeared from the Gallery app menus.” — [Reddit, r/GalaxyS24, 2026-06-03](https://reddit.com/r/GalaxyS24/comments/1tvsp5b/one_ui_85_bug_private_albums_option_completely/)
+
+### Putting photos into albums is slow and clunky
+*Product question: How many taps from camera roll to the right album?*
+
+> “There used to be an option to HIDE a photo from camera roll AND move it to album.” — [Reddit, r/ios, 2024-09-23](https://reddit.com/r/ios/comments/1fn9663/am_i_using_the_photos_app_wrong_do_people_really/lohnwi6/)
+> “Also, my mood varies: I want to be able to select from several of my favorite Albums collections on-the-fly, again, only ones that match my travel time.” — [Reddit, r/albumstheapp, 2026-07-21](https://reddit.com/r/albumstheapp/comments/1v25rf6/apple_shortcut_drive_jams_albums_navigation_timer/)
+> “I would like to link to an album and display as a grid or slide - I can create permalinks for albums on Piwago, but I can't find anything that doesn't involve linking individual images which defeats the purpose.” — [Reddit, r/webdev, 2026-07-27](https://reddit.com/r/webdev/comments/1v7p06s/portfolio_site_and_blog_media_management/)
+
+### No folders / nested albums / hierarchy
+*Product question: Can I put an album inside an album (Trip > Postable)?*
+
+> “The ability to group albums, for example, a "travel" album, with one album per country, and why not albums within albums within albums: "family" -> "birthday" -> "Jean" / "Paul", etc.” — [Reddit, r/ProtonDrive, 2025-05-19](https://reddit.com/r/ProtonDrive/comments/1kq935r/feedback_for_drive_album/)
+> “the photos app, after the new update there is no option to see all photos in a folder without clicking on all individual albums, so annoying, also no option to see the number of photos in a folder because of that” — [Reddit, r/ios, 2024-11-29](https://reddit.com/r/ios/comments/1h2jmln/what_annoys_you_about_ios_currently/lzmux5d/)
+> “Two of them have come back great; Meddle and Wish You Were Here are both fully in my library, with their iTunes LP extra content neatly nested in the album with all the songs (see pic 2 & 3).” — [Reddit, r/ITunes, 2025-10-23](https://reddit.com/r/ITunes/comments/1odt8w9/itunes_lp_not_attached_to_rest_of_album/)
+
+### Search and finding a specific photo
+*Product question: Can I find 'Vietnam sunset' in under three seconds?*
+
+> “Ideally, I would like my photos to be tagged, sorted and the ability to search individuals.” — [HN, 2024-06-24](https://news.ycombinator.com/item?id=40776477)
+> “I would like to link to an album and display as a grid or slide - I can create permalinks for albums on Piwago, but I can't find anything that doesn't involve linking individual images which defeats the purpose.” — [Reddit, r/webdev, 2026-07-27](https://reddit.com/r/webdev/comments/1v7p06s/portfolio_site_and_blog_media_management/)
+> “Dedicated Music Players** \- In my opinion, this is the best option to listen to local files, it allows you to organize by the tags, for instance the track artist or albums and usually allows for greater customization of the interface and a lot of them allow…” — [Reddit, r/GoodAssSub, 2026-02-13](https://reddit.com/r/GoodAssSub/comments/1r44lth/a_guide_to_local_files_ultimate_edition/)
 
 ## 4. Competitors: who already does this?
 
 | App | Rating | # ratings | Price | Last update | Features in its own marketing copy | Sample reviews read |
 |---|---:|---:|---|---|---|---:|
-| [Google Photos: Backup & Edit](https://apps.apple.com/us/app/google-photos-backup-edit/id962194608?uo=4) | 4.83 | 1,710,495 | Free | 2026-12-03 | folders, albums, duplicates/cleanup, AI features, sharing, memories | — |
-| [Cleanup: Phone Storage Cleaner](https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943?uo=4) | 4.65 | 782,532 | Free | 2026-11-26 | duplicates/cleanup, AI features, memories, privacy/vault, subscription | — |
-| [Lightroom Photo Editor & Video](https://apps.apple.com/us/app/lightroom-photo-editor-video/id878783582?uo=4) | 4.77 | 340,655 | Free | 2026-11-25 | AI features, sharing, memories | — |
-| [Amazon Photos: Photo & Video](https://apps.apple.com/us/app/amazon-photos-photo-video/id621574163?uo=4) | 4.81 | 235,582 | Free | 2026-12-08 | albums, duplicates/cleanup, sharing, memories, privacy/vault, subscription | — |
-| [Swipewipe: Photo Cleaner](https://apps.apple.com/us/app/swipewipe-photo-cleaner/id1583884012?uo=4) | 4.69 | 106,338 | Free | 2026-11-30 | swipe sorting, duplicates/cleanup, AI features, memories | — |
-| [Clever Cleaner: AI CleanUp App](https://apps.apple.com/us/app/clever-cleaner-ai-cleanup-app/id1666645584?uo=4) | 4.78 | 86,093 | Free | 2026-11-02 | swipe sorting, duplicates/cleanup, AI features, privacy/vault, subscription | — |
-| [Slidebox: Photo Cleaner App](https://apps.apple.com/us/app/slidebox-photo-cleaner-app/id984305203?uo=4) | 4.81 | 16,842 | Free | 2026-12-04 | swipe sorting, albums, duplicates/cleanup, memories, subscription | — |
-| [Flickr](https://apps.apple.com/us/app/flickr/id328407587?uo=4) | 4.51 | 14,944 | Free | 2026-12-08 | sharing | — |
-| [Photo & Video Cleaner: Slider](https://apps.apple.com/us/app/photo-video-cleaner-slider/id6444738335?uo=4) | 4.84 | 12,037 | Free | 2026-08-13 | swipe sorting, duplicates/cleanup, memories | — |
-| [Photo Cleaner ®](https://apps.apple.com/us/app/photo-cleaner/id6473627334?uo=4) | 4.79 | 5,339 | Free | 2026-12-02 | swipe sorting, duplicates/cleanup, sharing | — |
-| [Photomator – Photo Editor](https://apps.apple.com/us/app/photomator-photo-editor/id1444636541?uo=4) | 4.54 | 3,889 | Free | 2026-08-27 | AI features | — |
-| [Immich](https://apps.apple.com/us/app/immich/id1613945652?uo=4) | 4.80 | 825 | Free | 2026-11-19 | — | — |
-| [Ente Photos](https://apps.apple.com/us/app/ente-photos/id1542026904?uo=4) | 4.66 | 303 | Free | 2026-12-01 | folders, albums, AI features, sharing, memories, privacy/vault | — |
-| [Google Drive](https://apps.apple.com/us/app/google-drive/id507874739?uo=4) | 4.78 | 7,976,768 | Free | 2026-12-07 | folders, AI features, sharing, subscription | — |
-| [Cleaner Kit - Clean Up Storage](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4) | 4.44 | 357,634 | Free | 2026-12-01 | swipe sorting, albums, duplicates/cleanup, AI features, memories, privacy/vault, subscription | — |
-| [Gallery: Coloring book & decor](https://apps.apple.com/us/app/gallery-coloring-book-decor/id1456596043?uo=4) | 4.59 | 34,564 | Free | 2026-12-03 | subscription | — |
+| [Google Photos: Backup & Edit](https://apps.apple.com/us/app/google-photos-backup-edit/id962194608?uo=4) | 4.83 | 1,710,495 | Free | 2026-12-03 | folders, albums, duplicates/cleanup, AI features, sharing, memories | 150 (avg 3.99, 19.3% ≤2★) |
+| [Cleanup: Phone Storage Cleaner](https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943?uo=4) | 4.65 | 782,532 | Free | 2026-11-26 | duplicates/cleanup, AI features, memories, privacy/vault, subscription | 300 (avg 3.2, 43.3% ≤2★) |
+| [Lightroom Photo Editor & Video](https://apps.apple.com/us/app/lightroom-photo-editor-video/id878783582?uo=4) | 4.77 | 340,655 | Free | 2026-11-25 | AI features, sharing, memories | 300 (avg 4.06, 16.0% ≤2★) |
+| [Amazon Photos: Photo & Video](https://apps.apple.com/us/app/amazon-photos-photo-video/id621574163?uo=4) | 4.81 | 235,582 | Free | 2026-12-08 | albums, duplicates/cleanup, sharing, memories, privacy/vault, subscription | 134 (avg 4.22, 9.7% ≤2★) |
+| [Swipewipe: Photo Cleaner](https://apps.apple.com/us/app/swipewipe-photo-cleaner/id1583884012?uo=4) | 4.69 | 106,338 | Free | 2026-11-30 | swipe sorting, duplicates/cleanup, AI features, memories | 294 (avg 3.59, 28.6% ≤2★) |
+| [Clever Cleaner: AI CleanUp App](https://apps.apple.com/us/app/clever-cleaner-ai-cleanup-app/id1666645584?uo=4) | 4.78 | 86,093 | Free | 2026-11-02 | swipe sorting, duplicates/cleanup, AI features, privacy/vault, subscription | 296 (avg 4.82, 2.0% ≤2★) |
+| [Slidebox: Photo Cleaner App](https://apps.apple.com/us/app/slidebox-photo-cleaner-app/id984305203?uo=4) | 4.81 | 16,842 | Free | 2026-12-04 | swipe sorting, albums, duplicates/cleanup, memories, subscription | 63 (avg 4.3, 14.3% ≤2★) |
+| [Flickr](https://apps.apple.com/us/app/flickr/id328407587?uo=4) | 4.51 | 14,944 | Free | 2026-12-08 | sharing | 150 (avg 3.79, 27.3% ≤2★) |
+| [Photo & Video Cleaner: Slider](https://apps.apple.com/us/app/photo-video-cleaner-slider/id6444738335?uo=4) | 4.84 | 12,037 | Free | 2026-08-13 | swipe sorting, duplicates/cleanup, memories | 54 (avg 4.67, 7.4% ≤2★) |
+| [Photo Cleaner ®](https://apps.apple.com/us/app/photo-cleaner/id6473627334?uo=4) | 4.79 | 5,339 | Free | 2026-12-02 | swipe sorting, duplicates/cleanup, sharing | 50 (avg 4.4, 12.0% ≤2★) |
+| [Photomator – Photo Editor](https://apps.apple.com/us/app/photomator-photo-editor/id1444636541?uo=4) | 4.54 | 3,889 | Free | 2026-08-27 | AI features | 11 (avg 3.0, 54.5% ≤2★) |
+| [Immich](https://apps.apple.com/us/app/immich/id1613945652?uo=4) | 4.80 | 825 | Free | 2026-11-19 | — | 23 (avg 3.74, 30.4% ≤2★) |
+| [Ente Photos](https://apps.apple.com/us/app/ente-photos/id1542026904?uo=4) | 4.66 | 303 | Free | 2026-12-01 | folders, albums, AI features, sharing, memories, privacy/vault | 17 (avg 3.59, 35.3% ≤2★) |
+| [Google Drive](https://apps.apple.com/us/app/google-drive/id507874739?uo=4) | 4.78 | 7,976,768 | Free | 2026-12-07 | folders, AI features, sharing, subscription | 100 (avg 3.97, 22.0% ≤2★) |
+| [Cleaner Kit - Clean Up Storage](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4) | 4.44 | 357,634 | Free | 2026-12-01 | swipe sorting, albums, duplicates/cleanup, AI features, memories, privacy/vault, subscription | 200 (avg 2.96, 47.0% ≤2★) |
+| [Gallery: Coloring book & decor](https://apps.apple.com/us/app/gallery-coloring-book-decor/id1456596043?uo=4) | 4.59 | 34,564 | Free | 2026-12-03 | subscription | 50 (avg 3.1, 34.0% ≤2★) |
 | [Photos](https://apps.apple.com/us/app/photos/id1584215428?uo=4) | 3.09 | 16,214 | Free | 2026-10-19 | albums, duplicates/cleanup, AI features, sharing, memories, privacy/vault | — |
-| [Picnic: Clean Up Storage](https://apps.apple.com/us/app/picnic-clean-up-storage/id6450713784?uo=4) | 4.79 | 11,189 | Free | 2026-11-24 | swipe sorting, albums, duplicates/cleanup, memories, privacy/vault | — |
+| [Picnic: Clean Up Storage](https://apps.apple.com/us/app/picnic-clean-up-storage/id6450713784?uo=4) | 4.79 | 11,189 | Free | 2026-11-24 | swipe sorting, albums, duplicates/cleanup, memories, privacy/vault | 1 (avg 1.0, 100.0% ≤2★) |
 | [Cleeo Cleaner: Photo Organizer](https://apps.apple.com/us/app/cleeo-cleaner-photo-organizer/id6446240877?uo=4) | 4.44 | 6,782 | Free | 2026-09-24 | duplicates/cleanup, AI features | — |
 | [Gallery: Photo Vault & Cleaner](https://apps.apple.com/us/app/gallery-photo-vault-cleaner/id6458145804?uo=4) | 4.26 | 4,787 | Free | 2026-07-31 | albums, duplicates/cleanup, AI features, memories, privacy/vault, subscription | — |
 | [Photo Gallery - Gallery Lock](https://apps.apple.com/us/app/photo-gallery-gallery-lock/id1546710341?uo=4) | 4.50 | 4,664 | Free | 2026-07-20 | albums, AI features, sharing, privacy/vault, subscription | — |
@@ -313,18 +316,70 @@ Where the closest existing competitors fail their users.
 
 | # | Theme | Posts/reviews | Weighted score | Sources |
 |---|---|---:|---:|---|
-| 1 | **Fast triage: swipe to keep / delete / file** | 1 | 2.9 | HN 1 |
-| 2 | **Camera roll is a cluttered dumping ground** | 1 | 2.4 | HN 1 |
+| 1 | **Subscriptions, paywalls, ads, surprise charges** | 193 | 575.7 | App Store 364 |
+| 2 | **Camera roll is a cluttered dumping ground** | 52 | 109.2 | App Store 68, Reddit 1 |
+| 3 | **Duplicates, similar shots, blurry junk, storage** | 46 | 90.4 | App Store 56, Reddit 1 |
+| 4 | **Fast triage: swipe to keep / delete / file** | 45 | 85.3 | App Store 61 |
+| 5 | **Slow, laggy, buggy, crashes, battery** | 41 | 73.7 | App Store 52 |
+| 6 | **Live Photos, video, formats, quality loss** | 37 | 67.4 | App Store 43 |
+| 7 | **Interface / redesign / ease of use** | 30 | 48.7 | App Store 33 |
+| 8 | **Putting photos into albums is slow and clunky** | 24 | 44.8 | App Store 25 |
 
-### Fast triage: swipe to keep / delete / file
-*Product question: Can I clear 500 photos in five minutes?*
+### Subscriptions, paywalls, ads, surprise charges
+*Product question: Is the price fair and the paywall honest?*
 
-> “A lot of the apps use swipe-based UIs that only show one photo at a time, making it hard/impossible to see surrounding photos to make a proper decision” — [HN, Hacker News, 2025-01-21](https://news.ycombinator.com/item?id=42779886)
+> “I don’t understand why anyone would make their business practices based on taking advantage of someone not knowing how to cancel a ridiculously priced recurring cost app.” — [App Store, Cleaner Kit - Clean Up Storage review, 2★, 2018-10-10](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4)
+> “When you see an app for free and after downloading, you have to pay for app to work, I call that a scam.” — [App Store, Cleanup: Phone Storage Cleaner review, 1★, 2021-08-03](https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943?uo=4)
+> “My only question is why would I need the app on a subscription basis.” — [App Store, Cleaner Kit - Clean Up Storage review, 5★, 2020-03-24](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4)
 
 ### Camera roll is a cluttered dumping ground
 *Product question: Does the camera roll stay organised by itself?*
 
-> “I'm one of those people who somehow builds up an insanely bloated camera roll - 15 photos of the same restaurant dish, 10 versions of the same sunset.” — [HN, Hacker News, 2025-11-10](https://news.ycombinator.com/item?id=45879568)
+> “I went into my recently deleted and I had thousands of photos, even tens of thousands of photos that I hadn’t wanted to delete that the apps seem to have deleted.” — [App Store, Cleaner Kit - Clean Up Storage review, 1★, 2024-12-27](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4)
+> “As a last thing, if you have a big messy library, apps like Clever Cleaner can help a lot.” — [Reddit, r/ios, 2026-04-27](https://reddit.com/r/ios/comments/188ycql/organizing_photos/oin8adu/)
+> “When someone wants to clear out their camera roll, they don’t want to only delete 5 photos at a time!” — [App Store, Cleaner Kit - Clean Up Storage review, 1★, 2020-06-07](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4)
+
+### Duplicates, similar shots, blurry junk, storage
+*Product question: Does it find and clear the junk for me?*
+
+> “It saved me 5 gigabytes of storage and my photos are less tedious to view due to removing duplicates.” — [App Store, Cleaner Kit - Clean Up Storage review, 5★, 2020-03-24](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4)
+> “I’ve been trying to drop this app before the renewal goes through because it deleted a bunch of my pictures that we’re not duplicates.” — [App Store, Cleanup: Phone Storage Cleaner review, 1★, 2022-04-26](https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943?uo=4)
+> “clearing up storage **does not** give you battery, it merely means that your phones battery will die slower.” — [App Store, Cleaner Kit - Clean Up Storage review, 1★, 2020-05-14](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4)
+
+### Fast triage: swipe to keep / delete / file
+*Product question: Can I clear 500 photos in five minutes?*
+
+> “I have to delete each one of them by swiping left.” — [App Store, Cleanup: Phone Storage Cleaner review, 2★, 2022-04-27](https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943?uo=4)
+> “I ended up swiping 47k+ images, deleting 26k+, a huge relief!” — [App Store, Swipewipe: Photo Cleaner review, 2★, 2024-01-20](https://apps.apple.com/us/app/swipewipe-photo-cleaner/id1583884012?uo=4)
+> “Images, when swiping after a few minutes, get blurry and the operation system starts getting slow.” — [App Store, Swipewipe: Photo Cleaner review, 4★, 2024-01-07](https://apps.apple.com/us/app/swipewipe-photo-cleaner/id1583884012?uo=4)
+
+### Slow, laggy, buggy, crashes, battery
+*Product question: Is it instant on a 50,000-photo library?*
+
+> “There is no way to cancel this, so pretty much you are stuck paying for an app that is garbage, and expensive as hell.” — [App Store, Cleaner Kit - Clean Up Storage review, 1★, 2019-07-04](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4)
+> “As for the app itself it crashes every time I try to do anything.” — [App Store, Cleaner Kit - Clean Up Storage review, 1★, 2020-10-25](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4)
+> “clearing up storage **does not** give you battery, it merely means that your phones battery will die slower.” — [App Store, Cleaner Kit - Clean Up Storage review, 1★, 2020-05-14](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4)
+
+### Live Photos, video, formats, quality loss
+*Product question: Does it keep every pixel, Live Photo and video intact?*
+
+> “Why can’t I select and delete multiple photos and videos at a time?” — [App Store, Cleanup: Phone Storage Cleaner review, 2★, 2022-04-27](https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943?uo=4)
+> “The app makes it so much faster and it automatically makes different “albums” for you to sort your pics/videos into different categories (you can make as many albums as you want) I went from almost 5,000 pictures and 775 videos to 1,996 pictures and 407 video…” — [App Store, Slidebox: Photo Cleaner App review, 5★, 2021-08-19](https://apps.apple.com/us/app/slidebox-photo-cleaner-app/id984305203?uo=4)
+> “the limit is 5 videos per day, seriously, or pay $13 a week, for $13 I can get 2 terabytes of storage in iCloud :/” — [App Store, Cleanup: Phone Storage Cleaner review, 1★, 2026-04-07](https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943?uo=4)
+
+### Interface / redesign / ease of use
+*Product question: Is it obvious without a tutorial?*
+
+> “to the people reading this, it’s easy to delete you old photos + apps all it takes is 10 minutes maximum if you actually put effort into it.” — [App Store, Cleaner Kit - Clean Up Storage review, 1★, 2020-05-14](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4)
+> “Many of you may be too young to remember, but this is how things used to work.” — [App Store, Swipewipe: Photo Cleaner review, 1★, 2024-12-23](https://apps.apple.com/us/app/swipewipe-photo-cleaner/id1583884012?uo=4)
+> “These additions highly impact the app experience making it much less user friendly.” — [App Store, Swipewipe: Photo Cleaner review, 2★, 2024-01-20](https://apps.apple.com/us/app/swipewipe-photo-cleaner/id1583884012?uo=4)
+
+### Putting photos into albums is slow and clunky
+*Product question: How many taps from camera roll to the right album?*
+
+> “Why can’t I select and delete multiple photos and videos at a time?” — [App Store, Cleanup: Phone Storage Cleaner review, 2★, 2022-04-27](https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943?uo=4)
+> “You say you get rid of duplicates and that I don’t have to delete one by one….yet here I am being asked to delete one by one.” — [App Store, Cleanup: Phone Storage Cleaner review, 1★, 2024-07-29](https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943?uo=4)
+> “The app makes it so much faster and it automatically makes different “albums” for you to sort your pics/videos into different categories (you can make as many albums as you want) I went from almost 5,000 pictures and 775 videos to 1,996 pictures and 407 video…” — [App Store, Slidebox: Photo Cleaner App review, 5★, 2021-08-19](https://apps.apple.com/us/app/slidebox-photo-cleaner-app/id984305203?uo=4)
 
 ## 4b. Praise for swipe-sort / cleaner apps
 
@@ -332,89 +387,115 @@ Why people adopt them.
 
 | # | Theme | Posts/reviews | Weighted score | Sources |
 |---|---|---:|---:|---|
-| 1 | **Duplicates, similar shots, blurry junk, storage** | 2 | 7.8 | HN 5 |
-| 2 | **Live Photos, video, formats, quality loss** | 2 | 3.1 | HN 2 |
-| 3 | **Fast triage: swipe to keep / delete / file** | 1 | 2.0 | HN 2 |
-| 4 | **Camera roll is a cluttered dumping ground** | 1 | 2.0 | HN 2 |
+| 1 | **Subscriptions, paywalls, ads, surprise charges** | 145 | 252.8 | App Store 197, Reddit 2 |
+| 2 | **Duplicates, similar shots, blurry junk, storage** | 144 | 206.4 | App Store 164, Reddit 5, HN 2 |
+| 3 | **Interface / redesign / ease of use** | 138 | 189.7 | App Store 154 |
+| 4 | **Fast triage: swipe to keep / delete / file** | 103 | 170.2 | App Store 122, Reddit 6, HN 1 |
+| 5 | **Camera roll is a cluttered dumping ground** | 103 | 165.1 | App Store 122, Reddit 4, HN 2 |
+| 6 | **Live Photos, video, formats, quality loss** | 74 | 118.5 | App Store 90, Reddit 3, HN 1 |
+
+### Subscriptions, paywalls, ads, surprise charges
+*Product question: Is the price fair and the paywall honest?*
+
+> “But I will say that there is a “premium” version that has “all the features” and you aren’t required to buy it but I noticed ads were coming along, premium is only $8 and it is available to you forever if you decide to pay that (it’s not a monthly thing, only…” — [App Store, Slidebox: Photo Cleaner App review, 5★, 2021-08-19](https://apps.apple.com/us/app/slidebox-photo-cleaner-app/id984305203?uo=4)
+> “not exactly what I was looking for as I want tips to improve battery life as my battery on my new phone is draining very quickly - like within 3 hrs from a full charge.” — [App Store, Cleaner Kit - Clean Up Storage review, 3★, 2019-09-10](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4)
 
 ### Duplicates, similar shots, blurry junk, storage
 *Product question: Does it find and clear the junk for me?*
 
-> “The general concept is "keep the best, remove the rest", and in theory if you agree with the clustering/scoring and didn't want to make any amendments, you could clean up 100's of photos (and MBs) with just a few taps.” — [HN, Hacker News, 2025-11-10](https://news.ycombinator.com/item?id=45879568)
-> “The revolutionary photo and gallery cleaner designed to bring a fresh and creative approach to clean up your camera roll.” — [HN, Hacker News, 2025-07-19](https://news.ycombinator.com/item?id=44613208)
+> “If like me you have thousands of photos, many of them the similar or duplicates then this is a great easy to use app to help your storage capacity.” — [App Store, Cleaner Kit - Clean Up Storage review, 5★, 2020-03-24](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4)
+> “This app helps you clean up photos, videos and contacts.....” — [App Store, Cleaner Kit - Clean Up Storage review, 3★, 2019-09-10](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4)
 
-### Live Photos, video, formats, quality loss
-*Product question: Does it keep every pixel, Live Photo and video intact?*
+### Interface / redesign / ease of use
+*Product question: Is it obvious without a tutorial?*
 
-> “Would love feedback on voice quality, extraction accuracy, and whether the no-signup approach makes sense long-term.” — [HN, Hacker News, 2026-02-19](https://news.ycombinator.com/item?id=47070535)
-> “While other photo cleaner apps exist, none compare to the simplicity, enjoyment, and style that Swipe Clean brings to photo, video, screenshot, camera roll cleaning on a month-by-month basis.” — [HN, Hacker News, 2025-07-19](https://news.ycombinator.com/item?id=44613208)
+> “If like me you have thousands of photos, many of them the similar or duplicates then this is a great easy to use app to help your storage capacity.” — [App Store, Cleaner Kit - Clean Up Storage review, 5★, 2020-03-24](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4)
+> “This app is extremely easy to use, highly user friendly.” — [App Store, Swipewipe: Photo Cleaner review, 5★, 2024-01-15](https://apps.apple.com/us/app/swipewipe-photo-cleaner/id1583884012?uo=4)
 
 ### Fast triage: swipe to keep / delete / file
 *Product question: Can I clear 500 photos in five minutes?*
 
-> “While other photo cleaner apps exist, none compare to the simplicity, enjoyment, and style that Swipe Clean brings to photo, video, screenshot, camera roll cleaning on a month-by-month basis.” — [HN, Hacker News, 2025-07-19](https://news.ycombinator.com/item?id=44613208)
+> “All you have to do is swipe right or left and if you’ve used dating apps or anything, you know how easy it is to make a quick decision off of the first glance.” — [App Store, Swipewipe: Photo Cleaner review, 5★, 2024-01-15](https://apps.apple.com/us/app/swipewipe-photo-cleaner/id1583884012?uo=4)
+> “Sorting photos into albums in the native Photos app on iOS was really irritating and time-consuming.” — [App Store, Slidebox: Photo Cleaner App review, 5★, 2019-08-21](https://apps.apple.com/us/app/slidebox-photo-cleaner-app/id984305203?uo=4)
 
 ### Camera roll is a cluttered dumping ground
 *Product question: Does the camera roll stay organised by itself?*
 
-> “The revolutionary photo and gallery cleaner designed to bring a fresh and creative approach to clean up your camera roll.” — [HN, Hacker News, 2025-07-19](https://news.ycombinator.com/item?id=44613208)
+> “Thousands of pictures and videos and it took me days and sometimes weeks to fully finish it (sometimes I just gave up on it since it was overwhelming) for the first time I’ve managed to delete/organize my pics/videos in 2 days.” — [App Store, Slidebox: Photo Cleaner App review, 5★, 2021-08-19](https://apps.apple.com/us/app/slidebox-photo-cleaner-app/id984305203?uo=4)
+> “If like me you have thousands of photos, many of them the similar or duplicates then this is a great easy to use app to help your storage capacity.” — [App Store, Cleaner Kit - Clean Up Storage review, 5★, 2020-03-24](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4)
+
+### Live Photos, video, formats, quality loss
+*Product question: Does it keep every pixel, Live Photo and video intact?*
+
+> “Thousands of pictures and videos and it took me days and sometimes weeks to fully finish it (sometimes I just gave up on it since it was overwhelming) for the first time I’ve managed to delete/organize my pics/videos in 2 days.” — [App Store, Slidebox: Photo Cleaner App review, 5★, 2021-08-19](https://apps.apple.com/us/app/slidebox-photo-cleaner-app/id984305203?uo=4)
+> “This app helps you clean up photos, videos and contacts.....” — [App Store, Cleaner Kit - Clean Up Storage review, 3★, 2019-09-10](https://apps.apple.com/us/app/cleaner-kit-clean-up-storage/id1194582243?uo=4)
 
 ### Other gallery apps (Google Photos, Immich, Ente, Amazon, Lightroom…)
 
-### Google Photos (80 posts/reviews tagged)
+### Google Photos (111 posts/reviews tagged)
 
-**Complaints:** iCloud / sync / backup / storage cost; Sharing albums & photos with other people; Privacy, hidden / locked photos, data use
-> “(If you're someone who pays to keep your photos on Apple iCloud then you can use map view on their app; if you pay for Google Photos then likewise, but I pay for OneDrive which lacks a map view).” — [HN, Hacker News, 2025-07-16](https://news.ycombinator.com/item?id=44584335)
-> “It kind of worked for me, but when I told neighbors and friends what I was working on, they would tell me: "I need something like that, I have a mess that I need to back up and organize" I had no easy way of sharing what I had since I run my scripts from the…” — [HN, Hacker News, 2026-09-02](https://news.ycombinator.com/item?id=49536130)
+**Complaints:** iCloud / sync / backup / storage cost; Sharing albums & photos with other people; Slow, laggy, buggy, crashes, battery
+> “But those little quirks, the messaging mess, the meh photo/video quality, the weak calendar, the ecosystem break….” — [Reddit, r/GalaxyFold, 2025-08-29](https://reddit.com/r/GalaxyFold/comments/1n2wl4c/my_first_android_samsung_galaxy_z_fold7/)
+> “Yes, we ran through their troubleshooting steps, and made videos of us doing so, and posted them to a Google Photos album, and shared the link to the album with them, and they've viewed the videos that confirm the problem.” — [Reddit, r/TrySwitchBot, 2025-06-28](https://reddit.com/r/TrySwitchBot/comments/1lm9fb4/getting_support_from_switchbot_good_luck/)
 
-**Praise:** iCloud / sync / backup / storage cost; Interface / redesign / ease of use; Sharing albums & photos with other people
-> “Apple One (music, arcade, icloud, tv) - shared with my wife, we are not bit on TV but having all of this in one plan is a great value ($25/month)” — [HN, Hacker News, 2024-11-10](https://news.ycombinator.com/item?id=42098549)
-> “My friend and I love taking pictures on our phones, and we were looking for a super simple way to share them with the world.” — [HN, Hacker News, 2024-11-28](https://news.ycombinator.com/item?id=42264344)
+**Praise:** iCloud / sync / backup / storage cost; Putting photos into albums is slow and clunky; Sharing albums & photos with other people
+> “If you don't want to sync/backup to OneDrive and need a good backup solution, then you should use Google Photos.” — [Reddit, r/GalaxyFold, 2025-07-20](https://reddit.com/r/GalaxyFold/comments/1m53d8i/fold_settings_tips_tricks_and_app_recommendations/)
+> “It's much easier to set up albums with images and just switch between the images than going to the gallery, picking images and set them manually every single time.” — [Reddit, r/GalaxyFold, 2025-07-20](https://reddit.com/r/GalaxyFold/comments/1m53d8i/fold_settings_tips_tricks_and_app_recommendations/)
 
-**Requests:** iCloud / sync / backup / storage cost; Sharing albums & photos with other people; Getting photos out / import / switching
-> “It kind of worked for me, but when I told neighbors and friends what I was working on, they would tell me: "I need something like that, I have a mess that I need to back up and organize" I had no easy way of sharing what I had since I run my scripts from the…” — [HN, Hacker News, 2026-09-02](https://news.ycombinator.com/item?id=49536130)
-> “It kind of worked for me, but when I told neighbors and friends what I was working on, they would tell me: "I need something like that, I have a mess that I need to back up and organize" I had no easy way of sharing what I had since I run my scripts from the…” — [HN, Hacker News, 2026-09-02](https://news.ycombinator.com/item?id=49536130)
+**Requests:** iCloud / sync / backup / storage cost; Live Photos, video, formats, quality loss; Sharing albums & photos with other people
+> “Tldr: not being able to see local photos on immich mobile app means I can't set up my flow as I wish (backup organised albums only, use immich app to organise new local photos).” — [Reddit, r/immich, 2025-07-18](https://reddit.com/r/immich/comments/1m33t3o/not_sure_how_best_to_use_immich/)
+> “Please fix Google photos so I don't have to stay inside the app to download a photo or video to device or create of a link.” — [Reddit, r/googlephotos, 2025-07-01](https://reddit.com/r/googlephotos/comments/1lnvqt2/everything_wrong_with_google_photos/n0pbyht/)
 
-### Immich (31 posts/reviews tagged)
+### Immich (41 posts/reviews tagged)
 
-**Complaints:** Privacy, hidden / locked photos, data use; Camera roll is a cluttered dumping ground; iCloud / sync / backup / storage cost
-> “Recently my partner and I also launched a subscription-based cloud version, so those who don't have time or not interested in self-hosting could use it too.” — [HN, Hacker News, 2025-07-24](https://news.ycombinator.com/item?id=44669851)
-> “What they send is a mess, though, but it's all there.” — [HN, Hacker News, 2026-12-04](https://news.ycombinator.com/item?id=50758105)
+**Complaints:** iCloud / sync / backup / storage cost; Sharing albums & photos with other people; Memories, featured photos, resurfacing the past
+> “Recently, I enabled the photo backup in Immich, and ran into a problem where assets were duplicated because Immich doesn't seem to de-duplicate assets/albums between internal and external libraries.” — [Reddit, r/immich, 2026-06-19](https://reddit.com/r/immich/comments/1u9r1jy/do_you_trust_immich_enough_to_use_it_as_your/)
+> “\- Cons: cross-account album curation is painful (sharing chains needed to merge assets from multiple accounts into one album), same UX limits as option 2 for family members” — [Reddit, r/immich, 2026-05-09](https://reddit.com/r/immich/comments/1t81o6c/family_immich_setup_own_library_per_user_or/)
 
-**Praise:** Privacy, hidden / locked photos, data use; Subscriptions, paywalls, ads, surprise charges; Sort order, dates, location, metadata
-> “What would you love to see in a privacy policy (check our pp as well)” — [HN, Hacker News, 2026-06-05](https://news.ycombinator.com/item?id=48419076)
-> “We have built InlineStyle ( ), a unified cloud platform made for people who love open-source, dislike ads, and want control over their digital tools, without the hassle of self-hosting.” — [HN, Hacker News, 2025-05-31](https://news.ycombinator.com/item?id=44144041)
+**Praise:** Editing tools; Search and finding a specific photo; iCloud / sync / backup / storage cost
+> “Final puzzle to the plan is , once edited and album sorted, I will use paid iCloud subscription to a different t folder ( jpg with less file size- 72dpi works well on any device for viewing) so all family have access to.” — [Reddit, r/synology, 2025-12-27](https://reddit.com/r/synology/comments/1pw3xs2/synology_ds925_photos_question/nw50oh2/)
+> “This provides a clean, organized way to browse, search, and sort your albums, ensuring you find what you need in a flash.” — [Reddit, r/immich, 2025-08-23](https://reddit.com/r/immich/comments/1my1gu7/immich_power_tools_1800_empty_videos_bulk/)
 
-**Requests:** Getting photos out / import / switching; Privacy, hidden / locked photos, data use; iCloud / sync / backup / storage cost
-> “DietPi is a lightweight Debian based Linux distribution for SBCs and server systems, with the option to install desktop environments, too.” — [HN, Hacker News, 2026-09-13](https://news.ycombinator.com/item?id=49683146)
-> “I'd love feedback from others running self-hosted setups or ideas for new integrations!” — [HN, Hacker News, 2025-09-29](https://news.ycombinator.com/item?id=45414570)
+**Requests:** Sharing albums & photos with other people; iCloud / sync / backup / storage cost; No folders / nested albums / hierarchy
+> “I am trying to share my own Immich albums to my family and I would like them to be able to check the photos without having to use the server's VPN (that I have hosted, since everything is under WireGuard).” — [Reddit, r/immich, 2025-12-07](https://reddit.com/r/immich/comments/1pgjwtd/exposing_shared_albums_link_to_internet/)
+> “Another example: Immich allows you to create a shared album with the ability to upload content to it.” — [Reddit, r/selfhosted, 2024-11-22](https://reddit.com/r/selfhosted/comments/1gwmlal/introducing_yet_another_immich_proxy_proxy_for/lycpfjp/)
 
-### Ente (4 posts/reviews tagged)
+### Ente (6 posts/reviews tagged)
 
-**Complaints:** iCloud / sync / backup / storage cost; Interface / redesign / ease of use; Getting photos out / import / switching
-> “Going to iCloud.com on my Linux system isn’t horrible.” — [HN, Hacker News, 2026-10-16](https://news.ycombinator.com/item?id=50112483)
-> “There’s just basically nothing like that out there, certainly not at a good price, and most of them end up over-complicated or with a strange UI.[1]” — [HN, Hacker News, 2026-10-16](https://news.ycombinator.com/item?id=50112483)
+**Complaints:** Slow, laggy, buggy, crashes, battery; Duplicates, similar shots, blurry junk, storage; iCloud / sync / backup / storage cost
+> “On iPhone the Ente Photos app crashes from time to time, especially when backing up photos.” — [Reddit, r/enteio, 2025-07-30](https://reddit.com/r/enteio/comments/1md5248/ente_pros_cons_vs_something_like_icloud/n5zdnjn/)
+> “duplicate detection currently is rather limited in Ente compared to Apple Photos.” — [Reddit, r/enteio, 2025-07-30](https://reddit.com/r/enteio/comments/1md5248/ente_pros_cons_vs_something_like_icloud/n5zdnjn/)
 
-**Praise:** Getting photos out / import / switching; Memories, featured photos, resurfacing the past; Privacy, hidden / locked photos, data use
-> “As an example, I'm using Ente Photos after migrating away from iCloud Photos, and a small team has been making an amazing product that beats one of the most valuable companies in the world in many ways.” — [HN, Hacker News, 2026-12-04](https://news.ycombinator.com/item?id=50754988)
-> “It should be highlighted that the flagship app from ente is not their 2FA but their wonderful encrypted photo app.” — [HN, Hacker News, 2024-07-05](https://news.ycombinator.com/item?id=40885162)
+**Praise:** Memories, featured photos, resurfacing the past; Sharing albums & photos with other people; Interface / redesign / ease of use
+> “People – ground yourself with memories of your favorite people” — [Reddit, r/enteio, 2025-06-04](https://reddit.com/r/enteio/comments/1l33e3c/ente_photos_v11_powerful_widgets_onthisday/)
+> “Album links would now be visible to all participants**, making it easier for anyone in the album to share it with others.” — [Reddit, r/enteio, 2025-12-31](https://reddit.com/r/enteio/comments/1q0db61/introducing_rituals_public_links_for_everyone_and/)
 
 **Requests:** iCloud / sync / backup / storage cost
-> “Why can't I use Photos.app, and what differentiates Ente from iCloud Photos - at first (assumptive) glance, it appears redundant.” — [HN, Hacker News, 2026-07-17](https://news.ycombinator.com/item?id=48948891)
+> “Why can't I use Photos.app, and what differentiates Ente from iCloud Photos - at first (assumptive) glance, it appears redundant.” — [HN, 2026-07-17](https://news.ycombinator.com/item?id=48948891)
 
-### Lightroom (7 posts/reviews tagged)
+### Photomator (2 posts/reviews tagged)
 
-**Complaints:** Sharing albums & photos with other people; Interface / redesign / ease of use; iCloud / sync / backup / storage cost
-> “Apple's iCloud shared albums take 20+ seconds to load, and everything else comes with ads, cumbersome UIs, or social media distractions.” — [HN, Hacker News, 2026-03-10](https://news.ycombinator.com/item?id=47322838)
-> “Apple's iCloud shared albums take 20+ seconds to load, and everything else comes with ads, cumbersome UIs, or social media distractions.” — [HN, Hacker News, 2026-03-10](https://news.ycombinator.com/item?id=47322838)
+**Praise:** Duplicates, similar shots, blurry junk, storage; Editing tools
+> “6) “find duplicated within album” would be awesome.” — [Reddit, r/ApplePhotos, 2025-06-21](https://reddit.com/r/ApplePhotos/comments/1lgxyut/needed_features/)
+> “I use it as my main photo editing app, as it's does exactly what I need, does it good and fast.” — [HN, 2026-01-25](https://news.ycombinator.com/item?id=46756295)
 
-**Praise:** Editing tools; Sharing albums & photos with other people; Sort order, dates, location, metadata
-> “I wanted a way to edit fast but still have control over each photo.” — [HN, Hacker News, 2026-04-11](https://news.ycombinator.com/item?id=47733385)
-> “I just want to share photos with friends and family: fast, mobile-friendly, distraction-free.” — [HN, Hacker News, 2026-03-10](https://news.ycombinator.com/item?id=47322838)
+**Requests:** Sharing albums & photos with other people; Duplicates, similar shots, blurry junk, storage; No folders / nested albums / hierarchy
+> “1) should be able to edit photos from a shared album if you are the folder owner.” — [Reddit, r/ApplePhotos, 2025-06-21](https://reddit.com/r/ApplePhotos/comments/1lgxyut/needed_features/)
+> “4) delete duplicates feature should allow you to choose for all whether the older or newer version of the photo is what is deleted or kept.” — [Reddit, r/ApplePhotos, 2025-06-21](https://reddit.com/r/ApplePhotos/comments/1lgxyut/needed_features/)
 
-**Requests:** Editing tools; Getting photos out / import / switching; Interface / redesign / ease of use
-> “I wanted a way to edit fast but still have control over each photo.” — [HN, Hacker News, 2026-04-11](https://news.ycombinator.com/item?id=47733385)
-> “The Photo page gives you everything you need to manage your entire image library from import to completion.” — [HN, Hacker News, 2026-04-14](https://news.ycombinator.com/item?id=47761423)
+### Lightroom (14 posts/reviews tagged)
+
+**Complaints:** Editing tools; Getting photos out / import / switching; Live Photos, video, formats, quality loss
+> “In the past I used normal JPEG with HDR output (for when supported) and often had to adjust exposure for different platforms and also was often disappointed by the SDR version.” — [Reddit, r/photography, 2025-07-03](https://reddit.com/r/photography/comments/1lqirci/finally_found_an_hdr_export_setting_thats/)
+> “Is anyone still using Lightroom for management and just using Photomator for editing and finding it OK or is it just annoying to find photos in the folder structure everytime and then exporting / importing back into Lightroom?” — [Reddit, r/PixelmatorPro, 2025-08-18](https://reddit.com/r/PixelmatorPro/comments/1mtkpui/anyone_using_lightroom_for_management_and/)
+
+**Praise:** Sharing albums & photos with other people; Editing tools; Getting photos out / import / switching
+> “But he is most well known as a friend and regular collaborator to Bowie over the last two decades of his life, creating the artwork for Bowie’s last four studio albums: *The Next Day*, 2002’s *Heathen*, 2003’s *Reality* and Bowie’s 2016 swansong *Blackstar*,…” — [Reddit, r/DavidBowie, 2026-06-17](https://reddit.com/r/DavidBowie/comments/1u86xil/i_created_four_of_david_bowies_album_covers/os5s06d/)
+> “I realized not long ago that I should also exclude any photos that are in an album, because I didn't edit/favorite every photo I put in an album >\_< So you can learn from my mistake 😬” — [Reddit, r/Lightroom, 2025-01-06](https://reddit.com/r/Lightroom/comments/1huig36/bird_photographer_has_outgrown_apple_photos_but/m5myyzb/)
+
+**Requests:** Live Photos, video, formats, quality loss; Interface / redesign / ease of use; Camera roll is a cluttered dumping ground
+> “Audio transcription microtasks** \- short clips that need to be transcribed, usually just a few minutes each.” — [Reddit, r/beermoneyideas, 2026-06-13](https://reddit.com/r/beermoneyideas/comments/1u4fput/200_beermoney_ideas_you_can_do_from_home/)
+> “So you can continue to use those old photos in Lr Desktop or Lr Mobile, if you wish.” — [Reddit, r/Lightroom, 2026-01-22](https://reddit.com/r/Lightroom/comments/1qk2koo/moving_from_cloud_to_hdd/o13wm1g/)
 
 ## 5. YouTube: the critique / review / comparison videos found
 
@@ -467,6 +548,6 @@ Why people adopt them.
 
 - Reddit is read through the PullPush archive (reddit.com blocks cloud IPs), so very recent posts may be missing.
 - Apple Photos has no App Store reviews of its own; its criticism comes from Reddit, HN and YouTube only.
-- The public App Store review feed is patchy.
+- The public App Store review feed is patchy; no reviews could be fetched for: Photos.
 - Sentiment is keyword-based; sarcasm and long-range context are missed. Spot-check quotes before betting on a number.
 - Samples skew toward people who post online: power users and the annoyed.

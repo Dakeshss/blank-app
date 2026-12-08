@@ -29,12 +29,13 @@ def log(*args) -> None:
 class Http:
     """requests wrapper: spaced-out calls, retry with backoff on 429/5xx/network errors."""
 
-    def __init__(self, min_interval: float = 1.0, timeout: int = 30, retries: int = 4):
+    def __init__(self, min_interval: float = 1.0, timeout: int = 30, retries: int = 4, backoff: float = 2.0):
         self.s = requests.Session()
         self.s.headers.update({"User-Agent": UA, "Accept": "application/json,*/*"})
         self.min_interval = min_interval
         self.timeout = timeout
         self.retries = retries
+        self.backoff = backoff
         self._last = 0.0
         self._lock = threading.Lock()
 
@@ -61,7 +62,7 @@ class Http:
                 if attempt == self.retries:
                     log(f"  ! giving up on {url.split('?')[0]}: {e}")
                     return None
-                time.sleep(min(60.0, 2 ** attempt * 2 + random.random()))
+                time.sleep(min(90.0, 2 ** attempt * self.backoff + random.random()))
         return None
 
 

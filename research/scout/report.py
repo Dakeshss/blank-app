@@ -51,7 +51,8 @@ def _section_ranked(summary: dict, group: str, pol: str, title: str, intro: str,
 def _apps_table(apps: list[dict], review_stats: dict) -> list[str]:
     out = ["| App | Rating | # ratings | Price | Last update | Features in its own marketing copy | Sample reviews read |",
            "|---|---:|---:|---|---|---|---:|"]
-    for a in apps[:25]:
+    import config
+    for a in [x for x in apps if x['trackName'] not in config.EXCLUDE_APPS][:25]:
         rs = review_stats.get(a["trackName"], {})
         sample = f"{rs['n']} (avg {rs['avg']}, {rs['pct_low']}% ≤2★)" if rs else "—"
         out.append(

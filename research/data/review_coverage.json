@@ -1,0 +1,154 @@
+{
+  "Google Photos: Backup & Edit": {
+    "app_id": 962194608,
+    "reviews": 150,
+    "by_country": {
+      "us": 50,
+      "ca": 50,
+      "sg": 50
+    }
+  },
+  "Amazon Photos: Photo & Video": {
+    "app_id": 621574163,
+    "reviews": 160,
+    "by_country": {
+      "ca": 50,
+      "nz": 52,
+      "in": 31,
+      "sg": 27
+    }
+  },
+  "Cleanup: Phone Storage Cleaner": {
+    "app_id": 1510944943,
+    "reviews": 300,
+    "by_country": {
+      "ca": 200,
+      "in": 50,
+      "sg": 50
+    }
+  },
+  "Lightroom Photo Editor & Video": {
+    "app_id": 878783582,
+    "reviews": 300,
+    "by_country": {
+      "us": 100,
+      "au": 50,
+      "in": 100,
+      "za": 50
+    }
+  },
+  "Slidebox: Photo Cleaner App": {
+    "app_id": 984305203,
+    "reviews": 63,
+    "by_country": {
+      "us": 50,
+      "za": 13
+    }
+  },
+  "Flickr": {
+    "app_id": 328407587,
+    "reviews": 150,
+    "by_country": {
+      "us": 50,
+      "gb": 50,
+      "au": 50
+    }
+  },
+  "Swipewipe: Photo Cleaner": {
+    "app_id": 1583884012,
+    "reviews": 294,
+    "by_country": {
+      "us": 50,
+      "gb": 150,
+      "ie": 24,
+      "nz": 50,
+      "in": 12,
+      "za": 8
+    }
+  },
+  "Clever Cleaner: AI CleanUp App": {
+    "app_id": 1666645584,
+    "reviews": 346,
+    "by_country": {
+      "us": 50,
+      "ie": 146,
+      "in": 50,
+      "sg": 50,
+      "za": 50
+    }
+  },
+  "Photo Cleaner ®": {
+    "app_id": 6473627334,
+    "reviews": 50,
+    "by_country": {
+      "ca": 50
+    }
+  },
+  "Photo & Video Cleaner: Slider": {
+    "app_id": 6444738335,
+    "reviews": 54,
+    "by_country": {
+      "us": 50,
+      "ie": 2,
+      "sg": 2
+    }
+  },
+  "Photomator – Photo Editor": {
+    "app_id": 1444636541,
+    "reviews": 11,
+    "by_country": {
+      "ie": 11
+    }
+  },
+  "Immich": {
+    "app_id": 1613945652,
+    "reviews": 23,
+    "by_country": {
+      "gb": 23
+    }
+  },
+  "Ente Photos": {
+    "app_id": 1542026904,
+    "reviews": 17,
+    "by_country": {
+      "gb": 16,
+      "ie": 1
+    }
+  },
+  "Google Drive": {
+    "app_id": 507874739,
+    "reviews": 100,
+    "by_country": {
+      "us": 50,
+      "in": 50
+    }
+  },
+  "Gallery: Coloring book & decor": {
+    "app_id": 1456596043,
+    "reviews": 50,
+    "by_country": {
+      "au": 50
+    }
+  },
+  "Cleaner Kit - Clean Up Storage": {
+    "app_id": 1194582243,
+    "reviews": 200,
+    "by_country": {
+      "gb": 50,
+      "ca": 100,
+      "za": 50
+    }
+  },
+  "Photos": {
+    "app_id": 1584215428,
+    "reviews": 0,
+    "by_country": {}
+  },
+  "Picnic: Clean Up Storage": {
+    "app_id": 6450713784,
+    "reviews": 1,
+    "by_country": {
+      "za": 1
+    }
+  }
+}

@@ -63,7 +63,7 @@ def usable(d: Doc) -> bool:
     if d.kind == "video":
         return False
     if d.source == "appstore":
-        return True
+        return d.subject not in config.EXCLUDE_APPS
     blob = f"{d.title}\n{d.text}"
     if PROMO.search(blob):
         return False
@@ -76,6 +76,8 @@ def tag(docs: list[Doc]) -> list[dict]:
         if not usable(d):
             continue
         subject = detect_subject(d)
+        if subject == "general" and d.source != "appstore":
+            continue   # fuzzy archive search returns off-topic text; only count posts that name a photo product
         grp = group_of(subject, d)
         w = weight_of(d)
         sents = sentences(d)

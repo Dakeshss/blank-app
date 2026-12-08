@@ -38,6 +38,8 @@ DISCOVERY_QUERIES = [
 ]
 DISCOVERY_MIN_RATINGS = 500
 MAX_REVIEW_APPS = 18
+# Discovered by search but not photo-gallery products (colouring book, general cloud drive).
+EXCLUDE_APPS = {"Gallery: Coloring book & decor", "Google Drive"}
 
 # The public review feed is patchy: some countries/apps return nothing.
 # We try all of these and report real coverage per app.
@@ -154,6 +156,6 @@ SUBJECT_PATTERNS = [
 ]
 
 # Subjects that count as "the incumbent we want to beat".
-INCUMBENT_SUBJECTS = {"apple_photos", "general"}
+INCUMBENT_SUBJECTS = {"apple_photos"}
 # Subjects that are swipe-to-sort / cleaner apps (our closest direct competitors).
 SWIPE_SUBJECTS = {"slidebox", "swipewipe", "gemini_photos", "cleanup_apps"}

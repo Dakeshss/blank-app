@@ -10,11 +10,11 @@ import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import config
-from .common import PHOTOISH, Doc, Http, clean_text, iso_from_epoch, log, save_docs
+from .common import DATA, PHOTOISH, Doc, Http, clean_text, iso_from_epoch, load_docs, load_json, log, save_docs, save_json
 
 BASE = "https://api.pullpush.io/reddit/search/{kind}/"
 DEAD = {"[removed]", "[deleted]", ""}
-WORKERS = 5
+WORKERS = 2
 
 
 def _post_doc(p: dict, query: str) -> Doc | None:
@@ -52,7 +52,7 @@ MAKERS = {"submission": _post_doc, "comment": _comment_doc}
 
 
 def run(quick: bool = False) -> int:
-    http = Http(min_interval=1.5, timeout=90, retries=2)
+    http = Http(min_interval=4.0, timeout=90, retries=4, backoff=15.0)
     after = int(time.time() - config.LOOKBACK_YEARS * 365 * 86400)
 
     jobs: list[tuple[str, str, str | None]] = []   # (kind, query, subreddit)
@@ -68,22 +68,38 @@ def run(quick: bool = False) -> int:
         params = {"q": q, "after": after, "size": 100, "sort": "desc", "sort_type": "score"}
         if sub:
             params["subreddit"] = sub
-        rows = (http.get_json(BASE.format(kind=kind), params) or {}).get("data", [])
-        return job, rows
+        resp = http.get_json(BASE.format(kind=kind), params)
+        return job, (None if resp is None else resp.get("data", []))
 
-    docs: list[Doc] = []
-    done = 0
+    # Resumable: finished searches are remembered so a re-run only retries the failures.
+    state_path = DATA / "reddit_done.json"
+    done_keys = set() if quick else set(load_json(state_path, []))
+    docs: list[Doc] = [] if quick else load_docs(["reddit"])
+    todo = [j for j in jobs if "|".join(map(str, j)) not in done_keys]
+    log(f"  reddit: {len(jobs)} searches, {len(jobs) - len(todo)} already done, {len(todo)} to run")
+    done = failed = 0
     with ThreadPoolExecutor(max_workers=WORKERS) as pool:
-        futs = [pool.submit(work, j) for j in jobs]
+        futs = [pool.submit(work, j) for j in todo]
         for fut in as_completed(futs):
-            (kind, q, sub), rows = fut.result()
+            job, rows = fut.result()
+            kind, q, sub = job
+            done += 1
+            if rows is None:           # rate-limited / failed: leave it for the next run
+                failed += 1
+                log(f"  reddit [{done}/{len(todo)}] FAILED {kind} '{q}'{' r/' + sub if sub else ''} (will retry next run)")
+                continue
             made = [d for d in (MAKERS[kind](r, q) for r in rows) if d]
             docs += made
-            done += 1
-            log(f"  reddit [{done}/{len(jobs)}] {kind} '{q}'{' r/' + sub if sub else ''}: "
+            done_keys.add("|".join(map(str, job)))
+            log(f"  reddit [{done}/{len(todo)}] {kind} '{q}'{' r/' + sub if sub else ''}: "
                 f"{len(rows)} fetched, {len(made)} kept")
-            if done % 15 == 0:
-                save_docs("reddit", docs)   # checkpoint
+            if done % 10 == 0 and not quick:
+                save_docs("reddit", docs)
+                save_json(state_path, sorted(done_keys))
+    if not quick:
+        save_json(state_path, sorted(done_keys))
+    if failed:
+        log(f"  reddit: {failed} searches failed; run `python run.py collect reddit` again to retry only those")
 
     n = save_docs("reddit", docs)
     log(f"reddit: {n} unique docs saved")
